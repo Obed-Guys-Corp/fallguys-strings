@@ -23056,6 +23056,14 @@
     "text": "バンドルボーナス：幽霊屋敷"
   },
   {
+    "id": "fp28_content_a_line_5",
+    "text": "即座にゲットできる報酬：フローズンビーン"
+  },
+  {
+    "id": "fp28_content_a_line_7",
+    "text": "バンドルボーナス：ウサギのしっぽ"
+  },
+  {
     "id": "fp4_content_a_line_5",
     "text": "即座にゲットできる報酬：でぶチョコボ"
   },
@@ -23262,6 +23270,10 @@
   {
     "id": "fp_title_27",
     "text": "名声利用パス 2026年9月"
+  },
+  {
+    "id": "fp_title_28",
+    "text": "名声利用パス 2026年11月"
   },
   {
     "id": "fp_title_name",
@@ -30184,6 +30196,14 @@
     "text": "NEW"
   },
   {
+    "id": "new_iaps_disabled_desc",
+    "text": "Appleの新たな要件により、EUのiOSではアプリ内購入が一時的に利用できません。現在、復旧作業を行っており、復旧し次第、最新情報をお伝えします。"
+  },
+  {
+    "id": "new_iaps_disabled_title",
+    "text": "アプリ内購入は停止中"
+  },
+  {
     "id": "new_reward",
     "text": "新しい報酬！"
   },
@@ -30541,7 +30561,7 @@
   },
   {
     "id": "newsfeed_desc_iaps_disabled",
-    "text": "Xbox OneとXbox Series X|Sのプラットフォームで、ゲーム内のボイスチャットが一時的に無効になっています。現在、こちらの問題の解決に取り組んでいます。"
+    "text": "In-app purchases are temporarily unavailable on iOS in the EU due to Apple’s new requirements. We're working on restoring them and will share an update as soon as they're back."
   },
   {
     "id": "newsfeed_double_fame_season_end_generic_now",
@@ -30794,6 +30814,14 @@
   {
     "id": "newsfeed_famepass_27_lastchance_desc",
     "text": "名声利用パス「不気味なつまずき」が間もなく終了。フォールウィンだって永遠には続かない！カボチャや悪霊たちとチームを組んで、満月のうちに2倍の名声を獲得しよう！"
+  },
+  {
+    "id": "newsfeed_famepass_28_available_desc",
+    "text": "サンザンダードームが凍り始めている！厳寒の地で開催される凍てついたお祭りに参加しよう！雪ウサギやムースたち、さらには骸骨のフロストロードまで登場！暖かく着込んで冒険に備えよう！"
+  },
+  {
+    "id": "newsfeed_famepass_28_lastchance_desc",
+    "text": "名声利用パス「凍てついたお祭り」が間もなく終了！今すぐ2倍の名声を獲得し、雪かきを済ませて厳寒の動物たちや凍えるようなコスメティックアイテムを手に入れよう！"
   },
   {
     "id": "newsfeed_famepass_5_available_desc",
@@ -32581,7 +32609,7 @@
   },
   {
     "id": "newsfeed_title_iaps_disabled",
-    "text": "ボイスチャットは無効です"
+    "text": "In-app Purchases Disabled"
   },
   {
     "id": "newsfeed_title_last_chance",
@@ -32980,6 +33008,10 @@
     "text": "カボチャパイ"
   },
   {
+    "id": "nickname_28_0_01",
+    "text": "カチコチに凍結"
+  },
+  {
     "id": "nickname_anniversary_fp12",
     "text": "4周年パーティーの準備完了"
   },
@@ -32998,6 +33030,18 @@
   {
     "id": "nickname_fbc_mrc1_silver",
     "text": "フォールボール シルバーC1"
+  },
+  {
+    "id": "nickname_fbc_mrc2_bronze",
+    "text": "フォールボール ブロンズC2"
+  },
+  {
+    "id": "nickname_fbc_mrc2_gold",
+    "text": "フォールボール ゴールドC2"
+  },
+  {
+    "id": "nickname_fbc_mrc2_silver",
+    "text": "フォールボール シルバーC2"
   },
   {
     "id": "nickname_generic_001",
@@ -37613,6 +37657,10 @@
   },
   {
     "id": "ranked_fallball_cup_trios_cycle_1",
+    "text": "ランク戦フォールボールカップ・トリオ"
+  },
+  {
+    "id": "ranked_fallball_cup_trios_cycle_2",
     "text": "ランク戦フォールボールカップ・トリオ"
   },
   {

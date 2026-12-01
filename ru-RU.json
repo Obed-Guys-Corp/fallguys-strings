@@ -23056,6 +23056,14 @@
     "text": "Бонус набора: «Призрачная обитель»"
   },
   {
+    "id": "fp28_content_a_line_5",
+    "text": "Мгновенная награда: «Ледышка»"
+  },
+  {
+    "id": "fp28_content_a_line_7",
+    "text": "Бонус набора: «Милый пушистик»"
+  },
+  {
     "id": "fp4_content_a_line_5",
     "text": "Мгновенная награда: «Толстый чокобо»"
   },
@@ -23262,6 +23270,10 @@
   {
     "id": "fp_title_27",
     "text": "Славный абонемент, 09/2026"
+  },
+  {
+    "id": "fp_title_28",
+    "text": "Славный абонемент, 11/2026"
   },
   {
     "id": "fp_title_name",
@@ -30184,6 +30196,14 @@
     "text": "НОВОЕ"
   },
   {
+    "id": "new_iaps_disabled_desc",
+    "text": "Покупки в приложении временно недоступны на iOS в ЕС из-за новых требований Apple. Мы работаем над их восстановлением и сообщим, когда они снова станут доступны."
+  },
+  {
+    "id": "new_iaps_disabled_title",
+    "text": "Покупки в приложении отключены"
+  },
+  {
     "id": "new_reward",
     "text": "Новая награда!"
   },
@@ -30541,7 +30561,7 @@
   },
   {
     "id": "newsfeed_desc_iaps_disabled",
-    "text": "Голосовой чат в игре был временно отключён на Xbox One и Xbox Series X|S. Мы уже работаем над устранением проблемы."
+    "text": "In-app purchases are temporarily unavailable on iOS in the EU due to Apple’s new requirements. We're working on restoring them and will share an update as soon as they're back."
   },
   {
     "id": "newsfeed_double_fame_season_end_generic_now",
@@ -30794,6 +30814,14 @@
   {
     "id": "newsfeed_famepass_27_lastchance_desc",
     "text": "Наш Славный абонемент «Жуткая толкотня» заканчивается! Да, да! Даже Хэллоуинопад не может идти вечно. Присоединяйтесь к нашим тыквам и упырям прямо сейчас и получайте двойную славу, пока полная луна не скрылась за облаками!"
+  },
+  {
+    "id": "newsfeed_famepass_28_available_desc",
+    "text": "В Blunderdome приходят холода! Присоединяйтесь к нашим «Зимним торжествам» на крайнем сервере! Снежные кролики, Лось и даже костяной Владыка Хлада! Укутайтесь потеплее и готовьтесь отправиться в путь!"
+  },
+  {
+    "id": "newsfeed_famepass_28_lastchance_desc",
+    "text": "Наш Славный абонемент «Зимние торжества» заканчивается! Заработайте в 2 раза больше славы прямо сейчас, расчищая сугробы в поисках арктических животных и морозных украшений, а также многого другого!"
   },
   {
     "id": "newsfeed_famepass_5_available_desc",
@@ -32581,7 +32609,7 @@
   },
   {
     "id": "newsfeed_title_iaps_disabled",
-    "text": "Голосовой чат отключён"
+    "text": "In-app Purchases Disabled"
   },
   {
     "id": "newsfeed_title_last_chance",
@@ -32980,6 +33008,10 @@
     "text": "Тыквенный пирог"
   },
   {
+    "id": "nickname_28_0_01",
+    "text": "Кубик льда"
+  },
+  {
     "id": "nickname_anniversary_fp12",
     "text": "4-летняя годовщина"
   },
@@ -32998,6 +33030,18 @@
   {
     "id": "nickname_fbc_mrc1_silver",
     "text": "Игра в мяч\u00A0— серебро C1"
+  },
+  {
+    "id": "nickname_fbc_mrc2_bronze",
+    "text": "Игра в мяч\u00A0— бронза C2"
+  },
+  {
+    "id": "nickname_fbc_mrc2_gold",
+    "text": "Игра в мяч\u00A0— золото C2"
+  },
+  {
+    "id": "nickname_fbc_mrc2_silver",
+    "text": "Игра в мяч\u00A0— серебро C2"
   },
   {
     "id": "nickname_generic_001",
@@ -37614,6 +37658,10 @@
   {
     "id": "ranked_fallball_cup_trios_cycle_1",
     "text": "Чемпионат по игре в мяч\u00A0— ранговые тройки, цикл 1"
+  },
+  {
+    "id": "ranked_fallball_cup_trios_cycle_2",
+    "text": "Чемпионат по игре в мяч\u00A0— ранговые тройки, цикл 2"
   },
   {
     "id": "ranked_finals_marathon_cycle_1",

@@ -23056,6 +23056,14 @@
     "text": "번들 보너스: 귀신 처소"
   },
   {
+    "id": "fp28_content_a_line_5",
+    "text": "즉시 보상: 얼어붙은 젤리빈"
+  },
+  {
+    "id": "fp28_content_a_line_7",
+    "text": "번들 보너스: 토끼 꼬리"
+  },
+  {
     "id": "fp4_content_a_line_5",
     "text": "즉시 보상: 뚱보초코보"
   },
@@ -23262,6 +23270,10 @@
   {
     "id": "fp_title_27",
     "text": "2026년 9월 명성 패스"
+  },
+  {
+    "id": "fp_title_28",
+    "text": "2026년 11월 명성 패스"
   },
   {
     "id": "fp_title_name",
@@ -30184,6 +30196,14 @@
     "text": "신규"
   },
   {
+    "id": "new_iaps_disabled_desc",
+    "text": "Apple의 새로운 요구사항으로 인해 유럽연합의 iOS에서 앱 내 구매를 일시적으로 이용할 수 없습니다. 저희는 이를 복구하기 위해 노력하고 있으며, 다시 이용 가능해지는 대로 업데이트를 공유해 드릴 예정입니다."
+  },
+  {
+    "id": "new_iaps_disabled_title",
+    "text": "앱 내 구매 사용 불가"
+  },
+  {
     "id": "new_reward",
     "text": "새로운 보상!"
   },
@@ -30541,7 +30561,7 @@
   },
   {
     "id": "newsfeed_desc_iaps_disabled",
-    "text": "문제 해결을 위해 작업 중인 동안 Xbox One 및 Xbox Series X|S 플랫폼에서 게임 내 음성 대화가 일시적으로 비활성화되었습니다."
+    "text": "In-app purchases are temporarily unavailable on iOS in the EU due to Apple’s new requirements. We're working on restoring them and will share an update as soon as they're back."
   },
   {
     "id": "newsfeed_double_fame_season_end_generic_now",
@@ -30794,6 +30814,14 @@
   {
     "id": "newsfeed_famepass_27_lastchance_desc",
     "text": "오싹한 비틀비틀 명성 패스가 거의 끝나갑니다. 할로윈도 결국 끝이 있는 법이니까요! 아직 보름달이 떠 있는 지금, 호박과 구울과 함께 명성을 2배를 획득하세요!"
+  },
+  {
+    "id": "newsfeed_famepass_28_available_desc",
+    "text": "블런더돔이 얼기 시작합니다! 북극 지역에서 열리는 얼어붙은 축제에 참여하세요! 눈 토끼, 무스, 해골 서리 군주 코스튬으로 따뜻하게 챙겨 입고 여정을 떠나세요!"
+  },
+  {
+    "id": "newsfeed_famepass_28_lastchance_desc",
+    "text": "얼어붙은 축제 명성 패스가 거의 끝나갑니다! 눈 더미 속에서 북극 동물과 겨울 장식 아이템을 찾고 지금 바로 명성을 2배로 획득하세요!"
   },
   {
     "id": "newsfeed_famepass_5_available_desc",
@@ -32581,7 +32609,7 @@
   },
   {
     "id": "newsfeed_title_iaps_disabled",
-    "text": "음성 대화 비활성화됨"
+    "text": "In-app Purchases Disabled"
   },
   {
     "id": "newsfeed_title_last_chance",
@@ -32980,6 +33008,10 @@
     "text": "호박 파이"
   },
   {
+    "id": "nickname_28_0_01",
+    "text": "얼음 꽁꽁"
+  },
+  {
     "id": "nickname_anniversary_fp12",
     "text": "4랑을 담은 기념 파티"
   },
@@ -32998,6 +33030,18 @@
   {
     "id": "nickname_fbc_mrc1_silver",
     "text": "공 떨어져유 실버 C1"
+  },
+  {
+    "id": "nickname_fbc_mrc2_bronze",
+    "text": "공 떨어져유 브론즈 C2"
+  },
+  {
+    "id": "nickname_fbc_mrc2_gold",
+    "text": "공 떨어져유 골드 C2"
+  },
+  {
+    "id": "nickname_fbc_mrc2_silver",
+    "text": "공 떨어져유 실버 C2"
   },
   {
     "id": "nickname_generic_001",
@@ -37614,6 +37658,10 @@
   {
     "id": "ranked_fallball_cup_trios_cycle_1",
     "text": "랭크 공 떨어져유 컵 트리오 - 1사이클"
+  },
+  {
+    "id": "ranked_fallball_cup_trios_cycle_2",
+    "text": "랭크 공 떨어져유 컵 트리오 - 2사이클"
   },
   {
     "id": "ranked_finals_marathon_cycle_1",

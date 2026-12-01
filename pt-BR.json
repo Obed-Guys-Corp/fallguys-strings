@@ -23056,6 +23056,14 @@
     "text": "Bônus do Pacote: Casa Fantasmagórica"
   },
   {
+    "id": "fp28_content_a_line_5",
+    "text": "Recompensa Imediata: Picolé de Jujuba"
+  },
+  {
+    "id": "fp28_content_a_line_7",
+    "text": "Bônus do Pacote: Caudas de Coelho"
+  },
+  {
     "id": "fp4_content_a_line_5",
     "text": "Recompensa Imediata: Chocobo Gordo"
   },
@@ -23262,6 +23270,10 @@
   {
     "id": "fp_title_27",
     "text": "Jornada da Fama  — Setembro de 2026"
+  },
+  {
+    "id": "fp_title_28",
+    "text": "Jornada da Fama — Novembro de 2026"
   },
   {
     "id": "fp_title_name",
@@ -30184,6 +30196,14 @@
     "text": "NOVO"
   },
   {
+    "id": "new_iaps_disabled_desc",
+    "text": "Compras no aplicativo estão temporariamente indisponíveis no iOS na UE devido aos novos requisitos da Apple. Estamos trabalhando para restaurá-las e compartilharemos uma atualização assim que voltarem."
+  },
+  {
+    "id": "new_iaps_disabled_title",
+    "text": "Compras no Aplicativo Desabilitadas"
+  },
+  {
     "id": "new_reward",
     "text": "Nova recompensa!"
   },
@@ -30541,7 +30561,7 @@
   },
   {
     "id": "newsfeed_desc_iaps_disabled",
-    "text": "O Bate-papo por voz no jogo está desabilitado temporariamente nas plataformas Xbox One e Xbox Series X|S enquanto solucionamos um problema."
+    "text": "In-app purchases are temporarily unavailable on iOS in the EU due to Apple’s new requirements. We're working on restoring them and will share an update as soon as they're back."
   },
   {
     "id": "newsfeed_double_fame_season_end_generic_now",
@@ -30794,6 +30814,14 @@
   {
     "id": "newsfeed_famepass_27_lastchance_desc",
     "text": "Nossa Jornada da Fama Tombão de Arrepiar está quase no fim, até o Dia das Bruxas tem que acabar! Junte-se às nossas Abóboras e Fantasmas para ganhar o dobro de Fama agora mesmo enquanto a lua ainda está cheia!"
+  },
+  {
+    "id": "newsfeed_famepass_28_available_desc",
+    "text": "A Cúpula do Tombão está ficando congelada! Venha participar das nossas Festividades Congeladas no norte do Ártico! Coelhinhos da neve, alces e até um Nobre Congelante esquelético! Se agasalhe bem para a jornada!"
+  },
+  {
+    "id": "newsfeed_famepass_28_lastchance_desc",
+    "text": "Nossa Jornada da Fama das Festividades Congeladas está quase no fim! Ganhe o dobro de Fama no jogo agora mesmo enquanto você procura por animais árticos e itens cosméticos geladinhos nos montes de neve, e muito mais!"
   },
   {
     "id": "newsfeed_famepass_5_available_desc",
@@ -32581,7 +32609,7 @@
   },
   {
     "id": "newsfeed_title_iaps_disabled",
-    "text": "Bate-papo por voz desabilitado"
+    "text": "In-app Purchases Disabled"
   },
   {
     "id": "newsfeed_title_last_chance",
@@ -32980,6 +33008,10 @@
     "text": "Torta de Abóbora"
   },
   {
+    "id": "nickname_28_0_01",
+    "text": "Gelaaado"
+  },
+  {
     "id": "nickname_anniversary_fp12",
     "text": "Festa de quatro anos"
   },
@@ -32998,6 +33030,18 @@
   {
     "id": "nickname_fbc_mrc1_silver",
     "text": "Futebol Atrapalhado Prata C1"
+  },
+  {
+    "id": "nickname_fbc_mrc2_bronze",
+    "text": "Futebol Atrapalhado Bronze C2"
+  },
+  {
+    "id": "nickname_fbc_mrc2_gold",
+    "text": "Futebol Atrapalhado Ouro C2"
+  },
+  {
+    "id": "nickname_fbc_mrc2_silver",
+    "text": "Futebol Atrapalhado Prata C2"
   },
   {
     "id": "nickname_generic_001",
@@ -37614,6 +37658,10 @@
   {
     "id": "ranked_fallball_cup_trios_cycle_1",
     "text": "Copa Atrapalhada Ranqueada - Ciclo 1"
+  },
+  {
+    "id": "ranked_fallball_cup_trios_cycle_2",
+    "text": "Copa Atrapalhada Ranqueada - Ciclo 2"
   },
   {
     "id": "ranked_finals_marathon_cycle_1",

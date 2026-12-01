@@ -23056,6 +23056,14 @@
     "text": "Bonus za zestaw: Posępne Progi"
   },
   {
+    "id": "fp28_content_a_line_5",
+    "text": "Natychmiastowa nagroda: Zmarźlak"
+  },
+  {
+    "id": "fp28_content_a_line_7",
+    "text": "Bonus za zestaw: Kicajka"
+  },
+  {
     "id": "fp4_content_a_line_5",
     "text": "Natychmiastowa nagroda: Gruby chocobo"
   },
@@ -23262,6 +23270,10 @@
   {
     "id": "fp_title_27",
     "text": "Pociąg do sławy – wrzesień 2026"
+  },
+  {
+    "id": "fp_title_28",
+    "text": "Pociąg do sławy – listopad\u00A02026"
   },
   {
     "id": "fp_title_name",
@@ -30184,6 +30196,14 @@
     "text": "NOWE"
   },
   {
+    "id": "new_iaps_disabled_desc",
+    "text": "Zakupy w aplikacji są tymczasowo niedostępne na iOS w UE z powodu nowych wymagań Apple. Pracujemy nad ich przywróceniem i podzielimy się aktualizacją, gdy tylko znów będą dostępne."
+  },
+  {
+    "id": "new_iaps_disabled_title",
+    "text": "Zakupy w aplikacji wyłączone"
+  },
+  {
     "id": "new_reward",
     "text": "Nowe nagrody!"
   },
@@ -30541,7 +30561,7 @@
   },
   {
     "id": "newsfeed_desc_iaps_disabled",
-    "text": "Czat głosowy w grze jest tymczasowo wyłączony na platformach Xbox One i Xbox Series X|S. Obecnie pracujemy nad rozwiązaniem problemu."
+    "text": "In-app purchases are temporarily unavailable on iOS in the EU due to Apple’s new requirements. We're working on restoring them and will share an update as soon as they're back."
   },
   {
     "id": "newsfeed_double_fame_season_end_generic_now",
@@ -30794,6 +30814,14 @@
   {
     "id": "newsfeed_famepass_27_lastchance_desc",
     "text": "Pociąg do sławy: Upiorne upadki prawie dobiegł końca – nawet Fall-o-Ween musi kiedyś się skończyć! Dołącz do naszych dyń i upiorów i zdobądź podwójną sławę teraz, gdy księżyc jest jeszcze w pełni!"
+  },
+  {
+    "id": "newsfeed_famepass_28_available_desc",
+    "text": "Blunderdome zaczyna zamarzać! Dołącz do Mroźnych mistrzostw na arktycznej północy! Śnieżne króliczki, Łoś, a nawet skostniały Władca mrozu! Ubierz się ciepło, opanuj trwogę, zanim ruszysz w tę zimną drogę!"
+  },
+  {
+    "id": "newsfeed_famepass_28_lastchance_desc",
+    "text": "Nasz Pociąg do sławy: Mroźne mistrzostwa wkrótce odjedzie! Zdobądź teraz 2 x tyle sławy, usuwając zaspy w poszukiwaniu arktycznych zwierząt, lodowatych przedmiotów kosmetycznych i nie tylko!"
   },
   {
     "id": "newsfeed_famepass_5_available_desc",
@@ -32581,7 +32609,7 @@
   },
   {
     "id": "newsfeed_title_iaps_disabled",
-    "text": "Czat głosowy wyłączony"
+    "text": "In-app Purchases Disabled"
   },
   {
     "id": "newsfeed_title_last_chance",
@@ -32980,6 +33008,10 @@
     "text": "Dyniowa tarta"
   },
   {
+    "id": "nickname_28_0_01",
+    "text": "Kostek Zmarzłowski"
+  },
+  {
     "id": "nickname_anniversary_fp12",
     "text": "Będzie zabawa na 4\u00A0fajerki"
   },
@@ -32998,6 +33030,18 @@
   {
     "id": "nickname_fbc_mrc1_silver",
     "text": "Fasolkopiłka – srebro C1"
+  },
+  {
+    "id": "nickname_fbc_mrc2_bronze",
+    "text": "Fasolkopiłka – brąz C2"
+  },
+  {
+    "id": "nickname_fbc_mrc2_gold",
+    "text": "Fasolkopiłka – złoto C2"
+  },
+  {
+    "id": "nickname_fbc_mrc2_silver",
+    "text": "Fasolkopiłka – srebro C2"
   },
   {
     "id": "nickname_generic_001",
@@ -37614,6 +37658,10 @@
   {
     "id": "ranked_fallball_cup_trios_cycle_1",
     "text": "Rankingowe trio w Mistrzostwach Fasolkopiłki – cykl 1"
+  },
+  {
+    "id": "ranked_fallball_cup_trios_cycle_2",
+    "text": "Rankingowe trio w Mistrzostwach Fasolkopiłki – cykl 2"
   },
   {
     "id": "ranked_finals_marathon_cycle_1",

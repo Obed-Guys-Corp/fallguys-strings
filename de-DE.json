@@ -23056,6 +23056,14 @@
     "text": "Pack-Bonus: Geister-WG"
   },
   {
+    "id": "fp28_content_a_line_5",
+    "text": "Sofortbelohnung: Frostklotz"
+  },
+  {
+    "id": "fp28_content_a_line_7",
+    "text": "Paket-Bonus: Häschenschwanz"
+  },
+  {
     "id": "fp4_content_a_line_5",
     "text": "Sofortbelohnung: Chocomoppel"
   },
@@ -23262,6 +23270,10 @@
   {
     "id": "fp_title_27",
     "text": "Ruhm-Pass September '26"
+  },
+  {
+    "id": "fp_title_28",
+    "text": "Ruhm-Pass November '26"
   },
   {
     "id": "fp_title_name",
@@ -30184,6 +30196,14 @@
     "text": "NEU"
   },
   {
+    "id": "new_iaps_disabled_desc",
+    "text": "In-App-Käufe sind auf iOS in der EU aufgrund von Apples neuen Anforderungen vorübergehend nicht verfügbar. Wir arbeiten daran, sie wiederherzustellen, und werden ein Update teilen, sobald sie zurück sind."
+  },
+  {
+    "id": "new_iaps_disabled_title",
+    "text": "In-App-Käufe deaktiviert"
+  },
+  {
     "id": "new_reward",
     "text": "Neue Belohnung!"
   },
@@ -30541,7 +30561,7 @@
   },
   {
     "id": "newsfeed_desc_iaps_disabled",
-    "text": "Der Sprachchat im Spiel ist auf Xbox One und Xbox Series X|S vorübergehend deaktiviert, da wir an der Lösung eines Problems arbeiten."
+    "text": "In-app purchases are temporarily unavailable on iOS in the EU due to Apple’s new requirements. We're working on restoring them and will share an update as soon as they're back."
   },
   {
     "id": "newsfeed_double_fame_season_end_generic_now",
@@ -30794,6 +30814,14 @@
   {
     "id": "newsfeed_famepass_27_lastchance_desc",
     "text": "Unser Gruselstolperer-Ruhm-Pass neigt sich dem Ende zu\u00A0– auch Falloween währt nicht ewig! Begleite unsere Kürbisse und Gespenster und verdiene doppeltes Prestige, solange noch Vollmond ist!"
+  },
+  {
+    "id": "newsfeed_famepass_28_available_desc",
+    "text": "Die Stolperhalle friert langsam zu! Mach mit bei unseren frostigen Festivitäten im arktischen Norden! Schneehasen, Elche und sogar ein skelettartiger Frostfürst warten auf dich! Zieh dich warm an!"
+  },
+  {
+    "id": "newsfeed_famepass_28_lastchance_desc",
+    "text": "Unser Ruhm-Pass „Frostige Festivitäten“ neigt sich dem Ende zu! Verdiene den doppelten Ruhm, während du die Schneehaufen nach arktischen Tieren, coolen kosmetischen Gegenständen und mehr durchwühlst!"
   },
   {
     "id": "newsfeed_famepass_5_available_desc",
@@ -32581,7 +32609,7 @@
   },
   {
     "id": "newsfeed_title_iaps_disabled",
-    "text": "Sprachchat deaktiviert"
+    "text": "In-app Purchases Disabled"
   },
   {
     "id": "newsfeed_title_last_chance",
@@ -32980,6 +33008,10 @@
     "text": "Kürbiskuchen"
   },
   {
+    "id": "nickname_28_0_01",
+    "text": "Eisblock"
+  },
+  {
     "id": "nickname_anniversary_fp12",
     "text": "Klar für die Party"
   },
@@ -32998,6 +33030,18 @@
   {
     "id": "nickname_fbc_mrc1_silver",
     "text": "Sturzball Silber C1"
+  },
+  {
+    "id": "nickname_fbc_mrc2_bronze",
+    "text": "Sturzball Bronze C2"
+  },
+  {
+    "id": "nickname_fbc_mrc2_gold",
+    "text": "Sturzball Gold C2"
+  },
+  {
+    "id": "nickname_fbc_mrc2_silver",
+    "text": "Sturzball Silber C2"
   },
   {
     "id": "nickname_generic_001",
@@ -37614,6 +37658,10 @@
   {
     "id": "ranked_fallball_cup_trios_cycle_1",
     "text": "Ranked Sturzball-Meisterschaft (Trio)\u00A0– Runde\u00A01"
+  },
+  {
+    "id": "ranked_fallball_cup_trios_cycle_2",
+    "text": "Ranked Sturzball-Meisterschaft (Trio)\u00A0– Runde\u00A02"
   },
   {
     "id": "ranked_finals_marathon_cycle_1",

@@ -23056,6 +23056,14 @@
     "text": "Bonus de pack\u00A0: Demeure spectrale"
   },
   {
+    "id": "fp28_content_a_line_5",
+    "text": "Récompense instantanée\u00A0: Haricongelé"
+  },
+  {
+    "id": "fp28_content_a_line_7",
+    "text": "Bonus de pack\u00A0: Lapinou à collerette rose"
+  },
+  {
     "id": "fp4_content_a_line_5",
     "text": "Récompense instantanée\u00A0: Gros chocobo"
   },
@@ -23262,6 +23270,10 @@
   {
     "id": "fp_title_27",
     "text": "Pass VIP - Septembre 2026"
+  },
+  {
+    "id": "fp_title_28",
+    "text": "Pass VIP - Novembre\u00A02026"
   },
   {
     "id": "fp_title_name",
@@ -30184,6 +30196,14 @@
     "text": "NOUV."
   },
   {
+    "id": "new_iaps_disabled_desc",
+    "text": "Les achats dans l'appli sont temporairement indisponibles sur iOS dans l'UE en raison des nouvelles exigences d'Apple. Nous travaillons à les rétablir et te tiendrons au courant dès qu'ils seront de nouveau disponibles."
+  },
+  {
+    "id": "new_iaps_disabled_title",
+    "text": "Achats dans l'appli désactivés"
+  },
+  {
     "id": "new_reward",
     "text": "Nouvelle récompense\u00A0!"
   },
@@ -30541,7 +30561,7 @@
   },
   {
     "id": "newsfeed_desc_iaps_disabled",
-    "text": "Dû à problème sur lequel nous travaillons actuellement, le chat vocal en jeu est temporairement désactivé sur Xbox One et Xbox Series X|S."
+    "text": "In-app purchases are temporarily unavailable on iOS in the EU due to Apple’s new requirements. We're working on restoring them and will share an update as soon as they're back."
   },
   {
     "id": "newsfeed_double_fame_season_end_generic_now",
@@ -30794,6 +30814,14 @@
   {
     "id": "newsfeed_famepass_27_lastchance_desc",
     "text": "Notre Pass VIP Rencontres flippantes touche bientôt à sa fin. Eh oui, même Falloween en a une\u00A0! Gagne le double de Célébrité en compagnie de nos citrouilles et autres goules, tant que la lune est encore pleine\u00A0!"
+  },
+  {
+    "id": "newsfeed_famepass_28_available_desc",
+    "text": "Le Blunderdome commence à se couvrir d'un manteau de glace\u00A0! Viens prendre part à nos Festivités givrées dans les régions polaires du Grand Nord avec des lapins des neiges, des élans et même un Seigneur du gel squelettique\u00A0! Couvre-toi bien en prévision du périple\u00A0!"
+  },
+  {
+    "id": "newsfeed_famepass_28_lastchance_desc",
+    "text": "Notre Pass VIP Festivités givrées est presque terminé\u00A0! Gagne le double de célébrité à partir d'aujourd'hui et déblaie les congères qui cachent des animaux polaires, des objets cosmétiques super frais et bien plus encore\u00A0!"
   },
   {
     "id": "newsfeed_famepass_5_available_desc",
@@ -32581,7 +32609,7 @@
   },
   {
     "id": "newsfeed_title_iaps_disabled",
-    "text": "Chat vocal désactivé"
+    "text": "In-app Purchases Disabled"
   },
   {
     "id": "newsfeed_title_last_chance",
@@ -32980,6 +33008,10 @@
     "text": "Tarte à la citrouille"
   },
   {
+    "id": "nickname_28_0_01",
+    "text": "Complètement givré"
+  },
+  {
     "id": "nickname_anniversary_fp12",
     "text": "On se plie en quatre pour cette fête"
   },
@@ -32998,6 +33030,18 @@
   {
     "id": "nickname_fbc_mrc1_silver",
     "text": "Fall Ball C1 - Argent"
+  },
+  {
+    "id": "nickname_fbc_mrc2_bronze",
+    "text": "Fall Ball C2 - Bronze"
+  },
+  {
+    "id": "nickname_fbc_mrc2_gold",
+    "text": "Fall Ball C2 - Or"
+  },
+  {
+    "id": "nickname_fbc_mrc2_silver",
+    "text": "Fall Ball C2 - Argent"
   },
   {
     "id": "nickname_generic_001",
@@ -37614,6 +37658,10 @@
   {
     "id": "ranked_fallball_cup_trios_cycle_1",
     "text": "Trios Tournoi de Fall Ball classé - Cycle\u00A01"
+  },
+  {
+    "id": "ranked_fallball_cup_trios_cycle_2",
+    "text": "Trios Tournoi de Fall Ball classé - Cycle\u00A02"
   },
   {
     "id": "ranked_finals_marathon_cycle_1",

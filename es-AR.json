@@ -23056,6 +23056,14 @@
     "text": "Bonus del lote: Morada fantasmal"
   },
   {
+    "id": "fp28_content_a_line_5",
+    "text": "Recompensa instantánea: Bloque de hielo"
+  },
+  {
+    "id": "fp28_content_a_line_7",
+    "text": "Bonus del lote: Colita conejil"
+  },
+  {
     "id": "fp4_content_a_line_5",
     "text": "Recompensa instantánea: Chocobo gordo"
   },
@@ -23262,6 +23270,10 @@
   {
     "id": "fp_title_27",
     "text": "Pase de estrellas de septiembre de 2026"
+  },
+  {
+    "id": "fp_title_28",
+    "text": "Pase de estrellas de noviembre de 2026"
   },
   {
     "id": "fp_title_name",
@@ -30184,6 +30196,14 @@
     "text": "NUEVO"
   },
   {
+    "id": "new_iaps_disabled_desc",
+    "text": "Las compras en la aplicación no están disponibles temporalmente en iOS en la UE debido a los nuevos requisitos de Apple. Estamos trabajando para restablecerlas y compartiremos una actualización en cuanto vuelvan a estar disponibles."
+  },
+  {
+    "id": "new_iaps_disabled_title",
+    "text": "Compras en la aplicación deshabilitadas"
+  },
+  {
     "id": "new_reward",
     "text": "¡Nueva recompensa!"
   },
@@ -30541,7 +30561,7 @@
   },
   {
     "id": "newsfeed_desc_iaps_disabled",
-    "text": "El chat de voz del juego ha quedado desactivado temporalmente en Xbox One y Xbox Series X|S mientras trabajamos para solucionar un error."
+    "text": "In-app purchases are temporarily unavailable on iOS in the EU due to Apple’s new requirements. We're working on restoring them and will share an update as soon as they're back."
   },
   {
     "id": "newsfeed_double_fame_season_end_generic_now",
@@ -30794,6 +30814,14 @@
   {
     "id": "newsfeed_famepass_27_lastchance_desc",
     "text": "El pase de estrellas de Tropiezos terroríficos casi ha terminado, ¡incluso Sustolandia tiene que acabar! Únete a nuestras calabazas y espectros malignos para ganar ya el doble de fama mientras siga la luna llena."
+  },
+  {
+    "id": "newsfeed_famepass_28_available_desc",
+    "text": "¡La Cúpula del Tropiezo empieza a helarse! ¡Únete al Festival Congelado en el Ártico! Conejitos de nieve, alces e incluso un Señor de la escarcha esquelético. ¡Abrígate para el viaje!"
+  },
+  {
+    "id": "newsfeed_famepass_28_lastchance_desc",
+    "text": "¡El pase de estrellas del Festival Congelado casi ha terminado! Gana el doble de fama ya mismo mientras despejas la nieve en busca de animales árticos y objetos cosméticos helados."
   },
   {
     "id": "newsfeed_famepass_5_available_desc",
@@ -32581,7 +32609,7 @@
   },
   {
     "id": "newsfeed_title_iaps_disabled",
-    "text": "Chat de voz desactivado"
+    "text": "In-app Purchases Disabled"
   },
   {
     "id": "newsfeed_title_last_chance",
@@ -32980,6 +33008,10 @@
     "text": "Pastel de calabaza"
   },
   {
+    "id": "nickname_28_0_01",
+    "text": "Completamente congelado"
+  },
+  {
     "id": "nickname_anniversary_fp12",
     "text": "Todo listo para festejar"
   },
@@ -32998,6 +33030,18 @@
   {
     "id": "nickname_fbc_mrc1_silver",
     "text": "Pelota loca: Plata (C1)"
+  },
+  {
+    "id": "nickname_fbc_mrc2_bronze",
+    "text": "Pelota loca: Bronce (C2)"
+  },
+  {
+    "id": "nickname_fbc_mrc2_gold",
+    "text": "Pelota loca: Oro (C2)"
+  },
+  {
+    "id": "nickname_fbc_mrc2_silver",
+    "text": "Pelota loca: Plata (C2)"
   },
   {
     "id": "nickname_generic_001",
@@ -37614,6 +37658,10 @@
   {
     "id": "ranked_fallball_cup_trios_cycle_1",
     "text": "Clasificatoria: copa de la pelota loca de tríos (ciclo 1)"
+  },
+  {
+    "id": "ranked_fallball_cup_trios_cycle_2",
+    "text": "Clasificatoria: copa de la pelota loca de tríos (ciclo 2)"
   },
   {
     "id": "ranked_finals_marathon_cycle_1",

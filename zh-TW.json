@@ -23056,6 +23056,14 @@
     "text": "组合包奖励：幽宅"
   },
   {
+    "id": "fp28_content_a_line_5",
+    "text": "即刻奖励：冰豆人"
+  },
+  {
+    "id": "fp28_content_a_line_7",
+    "text": "组合包奖励：兔尾"
+  },
+  {
     "id": "fp4_content_a_line_5",
     "text": "即刻奖励：胖陆行鸟"
   },
@@ -23262,6 +23270,10 @@
   {
     "id": "fp_title_27",
     "text": "2026 年 9 月声誉之券"
+  },
+  {
+    "id": "fp_title_28",
+    "text": "2026 年 11 月声誉之券"
   },
   {
     "id": "fp_title_name",
@@ -30184,6 +30196,14 @@
     "text": "新"
   },
   {
+    "id": "new_iaps_disabled_desc",
+    "text": "由于Apple的新要求，iOS在欧盟暂时无法进行应用内购买。我们正在努力恢复，并会在恢复后尽快分享更新。"
+  },
+  {
+    "id": "new_iaps_disabled_title",
+    "text": "应用内购买已禁用"
+  },
+  {
     "id": "new_reward",
     "text": "全新奖励！"
   },
@@ -30541,7 +30561,7 @@
   },
   {
     "id": "newsfeed_desc_iaps_disabled",
-    "text": "为了解决一个问题，我们暂时禁用了 Xbox One 以及 Xbox Series X|S 平台上的游戏内语音聊天功能。"
+    "text": "In-app purchases are temporarily unavailable on iOS in the EU due to Apple’s new requirements. We're working on restoring them and will share an update as soon as they're back."
   },
   {
     "id": "newsfeed_double_fame_season_end_generic_now",
@@ -30794,6 +30814,14 @@
   {
     "id": "newsfeed_famepass_27_lastchance_desc",
     "text": "天下没有不散的宴席，糖豆万圣夜和“惊悚绊步”声誉之券也不例外！趁着满月尚未落下，立刻加入一众南瓜与恶鬼，获取 2 倍声誉值吧！"
+  },
+  {
+    "id": "newsfeed_famepass_28_available_desc",
+    "text": "雷霆巨豆中心开始上冻结冰啦！来北方极地加入我们的冰雪庆典吧！你将遇到雪兔、麋鹿——甚至白骨森森的冰霜领主！穿好棉裤，开启旅程吧！"
+  },
+  {
+    "id": "newsfeed_famepass_28_lastchance_desc",
+    "text": "冰雪庆典声誉之券就快要结束了！立刻清除雪堆，寻找极地动物和冰霜外观物品，赢得双倍声誉值，还有更多精彩等你发现！"
   },
   {
     "id": "newsfeed_famepass_5_available_desc",
@@ -32581,7 +32609,7 @@
   },
   {
     "id": "newsfeed_title_iaps_disabled",
-    "text": "语音聊天已禁用"
+    "text": "In-app Purchases Disabled"
   },
   {
     "id": "newsfeed_title_last_chance",
@@ -32980,6 +33008,10 @@
     "text": "南瓜派"
   },
   {
+    "id": "nickname_28_0_01",
+    "text": "霜冻冰封"
+  },
+  {
     "id": "nickname_anniversary_fp12",
     "text": "做好准备，四人组队"
   },
@@ -32998,6 +33030,18 @@
   {
     "id": "nickname_fbc_mrc1_silver",
     "text": "激情足球白银 C1"
+  },
+  {
+    "id": "nickname_fbc_mrc2_bronze",
+    "text": "激情足球青铜 C2"
+  },
+  {
+    "id": "nickname_fbc_mrc2_gold",
+    "text": "激情足球黄金 C2"
+  },
+  {
+    "id": "nickname_fbc_mrc2_silver",
+    "text": "激情足球白银 C2"
   },
   {
     "id": "nickname_generic_001",
@@ -37614,6 +37658,10 @@
   {
     "id": "ranked_fallball_cup_trios_cycle_1",
     "text": "激情足球糖豆杯三人组排位 - 循环 1"
+  },
+  {
+    "id": "ranked_fallball_cup_trios_cycle_2",
+    "text": "激情足球糖豆杯三人组排位 - 循环 2"
   },
   {
     "id": "ranked_finals_marathon_cycle_1",

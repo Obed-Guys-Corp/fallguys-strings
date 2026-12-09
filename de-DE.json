@@ -360,6 +360,82 @@
     "text": "Spieler einladen"
   },
   {
+    "id": "age_policy_verify_code_countdown",
+    "text": "Neuer Code in {0} Sek."
+  },
+  {
+    "id": "age_policy_verify_code_label",
+    "text": "und gib diesen Code ein"
+  },
+  {
+    "id": "age_policy_verify_creating_attempt",
+    "text": "Versuch {0} / {1}\u00A0..."
+  },
+  {
+    "id": "age_policy_verify_creating_body",
+    "text": "Altersverifizierung wird gestartet\u00A0..."
+  },
+  {
+    "id": "age_policy_verify_disclaimer_text",
+    "text": "Spieler unter 16\u00A0Jahren können mit der Erlaubnis eines verifizierten Elternteils oder Erziehungsberechtigten den Sprach- oder Text-Chat verwenden. Wenn du glaubst, dass das Alter in deinem Account falsch ist, besuche <u>epic.gm/dob</u> für mehr Informationen.\\n\\nIndem du die Verifizierung startest, stimmst du zu, dass Epic deine E-Mail-Adresse an Epics Kids Web Services (KWS) weitergibt, wo sie gemäß der Datenschutzrichtlinie von KWS verarbeitet wird.\\nBesuche <u>https://www.kidswebservices.com/privacy-policy</u>."
+  },
+  {
+    "id": "age_policy_verify_expired_body",
+    "text": "Die Verifizierung konnte nicht abgeschlossen werden. Bitte versuche es später erneut!"
+  },
+  {
+    "id": "age_policy_verify_expired_reason",
+    "text": "Grund: {0}"
+  },
+  {
+    "id": "age_policy_verify_finishing_body",
+    "text": "Altersverifizierung wird abgeschlossen\u00A0..."
+  },
+  {
+    "id": "age_policy_verify_launch_body_with_qr",
+    "text": "Die Sprach-Chat-Funktionen wurden deaktiviert, du musst dein Alter verifizieren.\\n\\n* Scanne den QR-Code oder drücke den {0}-Knopf. Schließe die Schritte ab und kehre hierher zurück, sobald du verifiziert wurdest."
+  },
+  {
+    "id": "age_policy_verify_launch_body_with_qr_console",
+    "text": "Die Sprach-Chat-Funktionen wurden deaktiviert, du musst dein Alter verifizieren.\\n* Scanne den QR-Code oder besuche:"
+  },
+  {
+    "id": "age_policy_verify_launch_body_without_qr",
+    "text": "Die Sprach-Chat-Funktionen wurden deaktiviert, du musst dein Alter verifizieren. Schließe die Schritte ab und kehre hierher zurück, sobald du verifiziert wurdest."
+  },
+  {
+    "id": "age_policy_verify_popup_body_with_qr",
+    "text": "Du musst dein Alter verifizieren, um diese Funktion nutzen zu können.\\n\\n* Scanne den QR-Code oder drücke den {0}-Knopf. Schließe die Schritte ab und kehre hierher zurück, sobald du verifiziert wurdest."
+  },
+  {
+    "id": "age_policy_verify_popup_body_with_qr_console",
+    "text": "Du musst dein Alter verifizieren, um diese Funktion nutzen zu können.\\n* Scanne den QR-Code oder besuche:"
+  },
+  {
+    "id": "age_policy_verify_popup_body_without_qr",
+    "text": "Du musst dein Alter verifizieren, um diese Funktion nutzen zu können. Schließe die Schritte ab und kehre hierher zurück, sobald du verifiziert wurdest."
+  },
+  {
+    "id": "age_policy_verify_popup_button_verify",
+    "text": "Altersverifizierung"
+  },
+  {
+    "id": "age_policy_verify_popup_header",
+    "text": "Verifiziere dein Alter"
+  },
+  {
+    "id": "age_policy_verify_session_error_body",
+    "text": "Altersverifizierung konnte nicht gestartet werden. Bitte versuche es später erneut.\\nGrund: {0}"
+  },
+  {
+    "id": "age_policy_verify_start_over_button",
+    "text": "ERNEUT BEGINNEN"
+  },
+  {
+    "id": "age_policy_verify_started_body",
+    "text": "Die Verifizierung läuft. Schließe die Schritte ab und kehre hierher zurück, sobald du verifiziert wurdest.\\nHat das nicht funktioniert? Du kannst es erneut versuchen!"
+  },
+  {
     "id": "age_warning_tile_screen",
     "text": "Dieses Spiel ist für Benutzer aller Altersklassen geeignet. Du kannst es in jedem Alter spielen."
   },

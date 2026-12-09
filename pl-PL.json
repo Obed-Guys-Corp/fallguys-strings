@@ -360,6 +360,82 @@
     "text": "Zaproś graczy"
   },
   {
+    "id": "age_policy_verify_code_countdown",
+    "text": "Nowy kod za {0} s"
+  },
+  {
+    "id": "age_policy_verify_code_label",
+    "text": "i wpisz ten kod"
+  },
+  {
+    "id": "age_policy_verify_creating_attempt",
+    "text": "Próba {0} / {1}..."
+  },
+  {
+    "id": "age_policy_verify_creating_body",
+    "text": "Próba rozpoczęcia weryfikacji wieku..."
+  },
+  {
+    "id": "age_policy_verify_disclaimer_text",
+    "text": "Gracze poniżej 16 roku życia mogą korzystać z czatu głosowego lub tekstowego za zgodą zweryfikowanego rodzica lub opiekuna. Jeśli uważasz, że wiek na twoim koncie jest niepoprawny, odwiedź stronę <u>epic.gm/dob</u>, aby uzyskać więcej informacji.\\n\\nRozpoczynając weryfikację, wyrażasz zgodę na udostępnienie przez Epic twojego adresu e-mail usługom Epic Kids Web Services (KWS), które będą go przetwarzać zgodnie z Polityką prywatności KWS.\\nOdwiedź <u>https://www.kidswebservices.com/privacy-policy</u>."
+  },
+  {
+    "id": "age_policy_verify_expired_body",
+    "text": "Nie udało się ukończyć weryfikacji. Spróbuj ponownie później!"
+  },
+  {
+    "id": "age_policy_verify_expired_reason",
+    "text": "Przyczyna: {0}"
+  },
+  {
+    "id": "age_policy_verify_finishing_body",
+    "text": "Kończenie weryfikacji wieku..."
+  },
+  {
+    "id": "age_policy_verify_launch_body_with_qr",
+    "text": "Funkcje czatu głosowego zostały wyłączone, musisz zweryfikować swój wiek.\\n\\n* Zeskanuj kod QR lub naciśnij przycisk {0}. Wykonaj kroki i wróć tutaj po weryfikacji."
+  },
+  {
+    "id": "age_policy_verify_launch_body_with_qr_console",
+    "text": "Funkcje czatu głosowego zostały wyłączone, musisz zweryfikować swój wiek.\\n* Zeskanuj kod QR lub odwiedź stronę:"
+  },
+  {
+    "id": "age_policy_verify_launch_body_without_qr",
+    "text": "Funkcje czatu głosowego zostały wyłączone, musisz zweryfikować swój wiek. Wykonaj wymagane kroki i wróć tutaj po weryfikacji."
+  },
+  {
+    "id": "age_policy_verify_popup_body_with_qr",
+    "text": "Musisz zweryfikować swój wiek, aby korzystać z tej funkcji.\\n\\n* Zeskanuj kod QR lub naciśnij przycisk {0}. Wykonaj wymagane kroki i wróć tutaj po weryfikacji."
+  },
+  {
+    "id": "age_policy_verify_popup_body_with_qr_console",
+    "text": "Aby korzystać z tej funkcji, musisz zweryfikować swój wiek.\\n* Zeskanuj kod QR lub odwiedź stronę:"
+  },
+  {
+    "id": "age_policy_verify_popup_body_without_qr",
+    "text": "Musisz zweryfikować swój wiek, aby korzystać z tej funkcji. Wykonaj wymagane kroki i wróć tutaj po weryfikacji."
+  },
+  {
+    "id": "age_policy_verify_popup_button_verify",
+    "text": "Zweryfikuj wiek"
+  },
+  {
+    "id": "age_policy_verify_popup_header",
+    "text": "Zweryfikuj swój wiek"
+  },
+  {
+    "id": "age_policy_verify_session_error_body",
+    "text": "Nie mogliśmy teraz rozpocząć weryfikacji wieku. Spróbuj ponownie później.\\nPowód: {0}"
+  },
+  {
+    "id": "age_policy_verify_start_over_button",
+    "text": "ZACZNIJ OD NOWA"
+  },
+  {
+    "id": "age_policy_verify_started_body",
+    "text": "Trwa weryfikacja. Wykonaj kroki i wróć tutaj po weryfikacji.\\nNie działa? Możesz zacząć od nowa!"
+  },
+  {
     "id": "age_warning_tile_screen",
     "text": "Gra jest przeznaczona dla wszystkich użytkowników. Możesz z niej korzystać niezależnie od wieku."
   },

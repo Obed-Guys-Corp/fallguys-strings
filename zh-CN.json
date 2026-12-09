@@ -360,6 +360,82 @@
     "text": "邀请玩家"
   },
   {
+    "id": "age_policy_verify_code_countdown",
+    "text": "{0}秒后获取新代码"
+  },
+  {
+    "id": "age_policy_verify_code_label",
+    "text": "并输入以下代码"
+  },
+  {
+    "id": "age_policy_verify_creating_attempt",
+    "text": "正在尝试{0}/{1}……"
+  },
+  {
+    "id": "age_policy_verify_creating_body",
+    "text": "正在尝试开始年龄验证……"
+  },
+  {
+    "id": "age_policy_verify_disclaimer_text",
+    "text": "未满16周岁的玩家在经认证的家长或监护人许可后，可以使用语音或文字聊天。如果认为你的账户年龄不正确，请访问<u>epic.gm/dob</u>了解更多信息。\\n\\n作者发起验证即代表您同意Epic将您的电子邮箱地址共享给Epic Kids Web Services（KWS），该服务将按照其隐私政策处理您的邮箱信息。\\n访问<u>https://www.kidswebservices.com/privacy-policy</u>。"
+  },
+  {
+    "id": "age_policy_verify_expired_body",
+    "text": "验证无法完成。请稍后重试！"
+  },
+  {
+    "id": "age_policy_verify_expired_reason",
+    "text": "原因：{0}"
+  },
+  {
+    "id": "age_policy_verify_finishing_body",
+    "text": "正在完成年龄验证……"
+  },
+  {
+    "id": "age_policy_verify_launch_body_with_qr",
+    "text": "语音聊天功能已被禁用，你需要验证年龄。\\n\\n*扫描二维码或按下{0}按钮。完成这些步骤，并在验证后返回此处。"
+  },
+  {
+    "id": "age_policy_verify_launch_body_with_qr_console",
+    "text": "语音聊天功能已被禁用，你需要验证年龄。\\n*扫描二维码或访问："
+  },
+  {
+    "id": "age_policy_verify_launch_body_without_qr",
+    "text": "语音聊天功能已被禁用，你需要验证年龄。完成这些步骤，并在验证后返回此处。"
+  },
+  {
+    "id": "age_policy_verify_popup_body_with_qr",
+    "text": "你需要验证年龄才能使用此功能。\\n\\n*扫描二维码或按下{0}按钮。完成这些步骤，并在验证后返回此处。"
+  },
+  {
+    "id": "age_policy_verify_popup_body_with_qr_console",
+    "text": "你需要验证年龄才能使用此功能。\\n*扫描二维码或访问："
+  },
+  {
+    "id": "age_policy_verify_popup_body_without_qr",
+    "text": "你需验证年龄后才能使用此功能。完成以下步骤，验证完成后返回这里。"
+  },
+  {
+    "id": "age_policy_verify_popup_button_verify",
+    "text": "验证年龄"
+  },
+  {
+    "id": "age_policy_verify_popup_header",
+    "text": "验证您的年龄"
+  },
+  {
+    "id": "age_policy_verify_session_error_body",
+    "text": "我们现在无法开始年龄验证。请稍后再试。\\n原因：{0}"
+  },
+  {
+    "id": "age_policy_verify_start_over_button",
+    "text": "重新开始"
+  },
+  {
+    "id": "age_policy_verify_started_body",
+    "text": "正在进行验证。完成步骤，并在验证后返回此处。\\n不管用吗？你可以重新开始！"
+  },
+  {
     "id": "age_warning_tile_screen",
     "text": "本游戏为全年龄游戏。 无论年龄大小，均可游玩。"
   },

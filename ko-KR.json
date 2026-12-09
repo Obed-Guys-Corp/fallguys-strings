@@ -360,6 +360,82 @@
     "text": "플레이어 초대"
   },
   {
+    "id": "age_policy_verify_code_countdown",
+    "text": "{0}초 후 새 코드 사용 가능"
+  },
+  {
+    "id": "age_policy_verify_code_label",
+    "text": "그리고 이 코드를 입력합니다"
+  },
+  {
+    "id": "age_policy_verify_creating_attempt",
+    "text": "{0}/{1} 시도 중..."
+  },
+  {
+    "id": "age_policy_verify_creating_body",
+    "text": "연령 인증 시작 시도 중..."
+  },
+  {
+    "id": "age_policy_verify_disclaimer_text",
+    "text": "만 16세 미만 플레이어는 본인 인증한 보호자의 동의를 얻어 음성 또는 텍스트 채팅을 사용할 수 있습니다. 계정 나이가 잘못되었다고 생각하신다면 <u>epic.gm/dob</u>에서 자세한 정보를 확인하세요.\\n\\n인증을 시작하면 에픽이 회원님의 이메일 주소를 에픽 Kids Web Services(KWS)와 공유하고, KWS가 자체 개인정보처리방침에 따라 해당 정보를 처리하는 데 동의하게 됩니다.\\n자세한 정보는 <u>https://www.kidswebservices.com/privacy-policy</u>를 방문해 주세요."
+  },
+  {
+    "id": "age_policy_verify_expired_body",
+    "text": "인증을 완료할 수 없습니다. 나중에 다시 시도하세요!"
+  },
+  {
+    "id": "age_policy_verify_expired_reason",
+    "text": "사유: {0}"
+  },
+  {
+    "id": "age_policy_verify_finishing_body",
+    "text": "연령 인증 완료 중..."
+  },
+  {
+    "id": "age_policy_verify_launch_body_with_qr",
+    "text": "음성 채팅 기능이 비활성화되었습니다. 연령을 인증해야 합니다.\\n\\n* QR 코드를 스캔하거나 {0} 버튼을 누르세요. 안내에 따라 절차를 완료한 뒤, 인증이 끝나면 이 화면으로 돌아오세요."
+  },
+  {
+    "id": "age_policy_verify_launch_body_with_qr_console",
+    "text": "음성 채팅 기능이 비활성화되었습니다. 연령을 인증해야 합니다.\\n* QR 코드를 스캔하거나 다음 주소로 이동하세요:"
+  },
+  {
+    "id": "age_policy_verify_launch_body_without_qr",
+    "text": "음성 채팅 기능이 비활성화되었습니다. 연령을 인증해야 합니다. 안내에 따라 절차를 완료한 뒤, 인증이 끝나면 이 화면으로 돌아오세요."
+  },
+  {
+    "id": "age_policy_verify_popup_body_with_qr",
+    "text": "이 기능을 사용하려면 연령을 인증해야 합니다.\\n\\n* QR 코드를 스캔하거나 {0} 버튼을 누르세요. 안내에 따라 단계를 진행하고, 인증이 완료되면 이 화면으로 돌아오세요."
+  },
+  {
+    "id": "age_policy_verify_popup_body_with_qr_console",
+    "text": "이 기능을 사용하려면 연령을 인증해야 합니다.\\n* QR 코드를 스캔하거나 다음 페이지를 방문하세요:"
+  },
+  {
+    "id": "age_policy_verify_popup_body_without_qr",
+    "text": "이 기능을 사용하려면 연령을 인증해야 합니다. 안내에 따라 절차를 완료한 뒤, 인증이 끝나면 이 화면으로 돌아오세요."
+  },
+  {
+    "id": "age_policy_verify_popup_button_verify",
+    "text": "연령 인증"
+  },
+  {
+    "id": "age_policy_verify_popup_header",
+    "text": "연령 인증"
+  },
+  {
+    "id": "age_policy_verify_session_error_body",
+    "text": "지금은 연령 인증을 시작할 수 없습니다. 나중에 다시 시도해 주세요.\\n사유: {0}"
+  },
+  {
+    "id": "age_policy_verify_start_over_button",
+    "text": "다시 시작"
+  },
+  {
+    "id": "age_policy_verify_started_body",
+    "text": "인증이 진행 중입니다. 인증을 마친 후 이 화면으로 돌아오세요.\\n진행되지 않나요? 처음부터 다시 시작할 수 있습니다!"
+  },
+  {
     "id": "age_warning_tile_screen",
     "text": "이 게임은 모든 사용자를 위한 게임입니다. 연령에 상관없이 플레이할 수 있습니다."
   },

@@ -360,6 +360,82 @@
     "text": "プレイヤーを招待する"
   },
   {
+    "id": "age_policy_verify_code_countdown",
+    "text": "新しいコードは{0}秒後に利用可能"
+  },
+  {
+    "id": "age_policy_verify_code_label",
+    "text": "このコードを入力する"
+  },
+  {
+    "id": "age_policy_verify_creating_attempt",
+    "text": "{0}/{1}回試行…"
+  },
+  {
+    "id": "age_policy_verify_creating_body",
+    "text": "年齢確認を開始しようとしています…"
+  },
+  {
+    "id": "age_policy_verify_disclaimer_text",
+    "text": "16歳未満のプレイヤーは、認証済みの親または保護者の許可を得てボイスチャットやテキストチャットを使用できます。あなたのアカウントの年齢情報が間違っていると思う場合、<u>epic.gm/dob</u>で詳細をご覧ください。\\n\\n認証を開始することにより、Epicがお客様のメールアドレスをEpicのKids Web Services (KWS)と共有し、KWSがそのプライバシーポリシーに従って処理することに同意したものとみなされます。\\n<u>https://www.kidswebservices.com/privacy-policy</u>をご覧ください。"
+  },
+  {
+    "id": "age_policy_verify_expired_body",
+    "text": "確認を完了できませんでした。しばらくしてからもう一度お試しください！"
+  },
+  {
+    "id": "age_policy_verify_expired_reason",
+    "text": "理由：{0}"
+  },
+  {
+    "id": "age_policy_verify_finishing_body",
+    "text": "年齢確認を完了しています…"
+  },
+  {
+    "id": "age_policy_verify_launch_body_with_qr",
+    "text": "ボイスチャット機能が無効になっています。年齢を認証する必要があります。\\n\\n* QRコードをスキャンするか、{0}ボタンを押してください。手順を完了し、確認が完了したらここに戻ってください。"
+  },
+  {
+    "id": "age_policy_verify_launch_body_with_qr_console",
+    "text": "ボイスチャット機能が無効になっています。年齢を認証する必要があります。\\n* QRコードをスキャンするか、次のサイトにアクセスしてください:"
+  },
+  {
+    "id": "age_policy_verify_launch_body_without_qr",
+    "text": "ボイスチャット機能が無効になっています。年齢を認証する必要があります。手順を完了し、確認が完了したらここに戻ってください。"
+  },
+  {
+    "id": "age_policy_verify_popup_body_with_qr",
+    "text": "この機能を使用するには、年齢確認を行う必要があります。\\n\\n* QRコードをスキャンするか、{0}ボタンを押します。手順を完了し、確認が完了したらここに戻ってください。"
+  },
+  {
+    "id": "age_policy_verify_popup_body_with_qr_console",
+    "text": "この機能を使用するには、年齢確認を行う必要があります。\\n* QRコードをスキャンするか、次のサイトにアクセスしてください:"
+  },
+  {
+    "id": "age_policy_verify_popup_body_without_qr",
+    "text": "この機能を使用するには、年齢確認を行う必要があります。手順を完了し、確認が完了したらここに戻ってください。"
+  },
+  {
+    "id": "age_policy_verify_popup_button_verify",
+    "text": "年齢を確認"
+  },
+  {
+    "id": "age_policy_verify_popup_header",
+    "text": "年齢を確認"
+  },
+  {
+    "id": "age_policy_verify_session_error_body",
+    "text": "現在、年齢確認を開始できませんでした。しばらくしてからもう一度お試しください。\\n理由：{0}"
+  },
+  {
+    "id": "age_policy_verify_start_over_button",
+    "text": "やり直す"
+  },
+  {
+    "id": "age_policy_verify_started_body",
+    "text": "認証を処理中です。手順を完了し、確認が済みましたらここに戻ってください。\\n上手くいかない場合は、お手数ですが、最初からやり直してみてください。"
+  },
+  {
     "id": "age_warning_tile_screen",
     "text": "このゲームはすべてのユーザー向けです。 年齢に関係なく、誰でもプレイできます。"
   },

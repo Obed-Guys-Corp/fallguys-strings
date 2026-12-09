@@ -360,6 +360,82 @@
     "text": "Invitar jugadores"
   },
   {
+    "id": "age_policy_verify_code_countdown",
+    "text": "Nuevo código en {0}s"
+  },
+  {
+    "id": "age_policy_verify_code_label",
+    "text": "e introduce este código"
+  },
+  {
+    "id": "age_policy_verify_creating_attempt",
+    "text": "Intento {0} / {1}..."
+  },
+  {
+    "id": "age_policy_verify_creating_body",
+    "text": "Intentando iniciar la verificación de edad..."
+  },
+  {
+    "id": "age_policy_verify_disclaimer_text",
+    "text": "Los jugadores menores de 16 años pueden utilizar el chat de voz o de texto con el permiso de un padre, madre o tutor legal verificado. Si crees que la edad que figura en tu cuenta es incorrecta, consulta <u>epic.gm/dob</u> para más información.\\n\\nAl iniciar la verificación, das tu consentimiento para que Epic comparta tu dirección de correo electrónico con Kids Web Services (KWS) de Epic, que la tratará de acuerdo con su política de privacidad.\\nVisita <u>https://www.kidswebservices.com/privacy-policy</u>."
+  },
+  {
+    "id": "age_policy_verify_expired_body",
+    "text": "No se ha podido completar la verificación. ¡Inténtalo de nuevo más tarde!"
+  },
+  {
+    "id": "age_policy_verify_expired_reason",
+    "text": "Motivo: {0}"
+  },
+  {
+    "id": "age_policy_verify_finishing_body",
+    "text": "Completando la verificación de edad..."
+  },
+  {
+    "id": "age_policy_verify_launch_body_with_qr",
+    "text": "Las funciones del chat de voz se han deshabilitado; tienes que verificar tu edad.\\n\\n* Escanea el código QR o pulsa el botón {0}. Completa los pasos y vuelve aquí una vez que se hayan verificado."
+  },
+  {
+    "id": "age_policy_verify_launch_body_with_qr_console",
+    "text": "Las funciones del chat de voz están deshabilitadas; tienes que verificar tu edad.\\n* Escanea el código QR o visita:"
+  },
+  {
+    "id": "age_policy_verify_launch_body_without_qr",
+    "text": "Las funciones del chat de voz se han deshabilitado, tienes que verificar tu edad. Completa los pasos correspondientes y vuelve aquí cuando se haya verificado tu edad."
+  },
+  {
+    "id": "age_policy_verify_popup_body_with_qr",
+    "text": "Debes verificar tu edad para usar esta función.\\n\\n* Escanea el código QR o pulsa el botón {0}. Completa los pasos y vuelve aquí una vez que se hayan verificado."
+  },
+  {
+    "id": "age_policy_verify_popup_body_with_qr_console",
+    "text": "Debes verificar tu edad para utilizar esta función.\\n* Escanea el código QR o visita:"
+  },
+  {
+    "id": "age_policy_verify_popup_body_without_qr",
+    "text": "Debes verificar tu edad para utilizar esta función. Completa los pasos y vuelve aquí una vez que se hayan verificado."
+  },
+  {
+    "id": "age_policy_verify_popup_button_verify",
+    "text": "Verificar edad"
+  },
+  {
+    "id": "age_policy_verify_popup_header",
+    "text": "Verifica tu edad"
+  },
+  {
+    "id": "age_policy_verify_session_error_body",
+    "text": "No hemos podido iniciar la verificación de edad ahora mismo. Vuelve a intentarlo más tarde.\\nMotivo: {0}"
+  },
+  {
+    "id": "age_policy_verify_start_over_button",
+    "text": "VOLVER A EMPEZAR"
+  },
+  {
+    "id": "age_policy_verify_started_body",
+    "text": "Verificación en curso. Completa los pasos correspondientes y vuelve aquí cuando se haya verificado.\\n¿No funciona? ¡Puedes empezar de nuevo!"
+  },
+  {
     "id": "age_warning_tile_screen",
     "text": "Este juego es para todos los usuarios. Puedes usarlos tengas la edad que tengas."
   },

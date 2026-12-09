@@ -360,6 +360,82 @@
     "text": "Inviter des joueurs"
   },
   {
+    "id": "age_policy_verify_code_countdown",
+    "text": "Nouveau code dans {0}\u00A0s"
+  },
+  {
+    "id": "age_policy_verify_code_label",
+    "text": "et saisissez ce code"
+  },
+  {
+    "id": "age_policy_verify_creating_attempt",
+    "text": "Tentative {0} / {1}..."
+  },
+  {
+    "id": "age_policy_verify_creating_body",
+    "text": "Tentative de démarrage de la vérification de l'âge..."
+  },
+  {
+    "id": "age_policy_verify_disclaimer_text",
+    "text": "Les joueurs de moins de 16\u00A0ans peuvent utiliser la discussion vocale ou textuelle avec l'autorisation d'un parent ou tuteur légal vérifié. Si vous pensez que l'âge indiqué sur votre compte est incorrect, visitez <u>epic.gm/dob</u> pour plus d'informations.\\n\\nEn lançant la vérification, vous consentez à ce qu'Epic partage votre adresse e-mail avec les Kids Web Services d'Epic (KWS), qui la traitera conformément à sa Politique de confidentialité.\\nRendez-vous sur <u>https://www.kidswebservices.com/privacy-policy</u>."
+  },
+  {
+    "id": "age_policy_verify_expired_body",
+    "text": "La vérification n'a pas pu être effectuée. Veuillez réessayer ultérieurement\u00A0!"
+  },
+  {
+    "id": "age_policy_verify_expired_reason",
+    "text": "Motif\u00A0: {0}"
+  },
+  {
+    "id": "age_policy_verify_finishing_body",
+    "text": "Fin de la vérification de l'âge..."
+  },
+  {
+    "id": "age_policy_verify_launch_body_with_qr",
+    "text": "Les fonctionnalités de discussion vocale ont été désactivées, vous devez vérifier votre âge.\\n\\n* Scannez le code QR ou appuyez sur le bouton {0}. Effectuez les étapes et revenez ici une fois la vérification terminée."
+  },
+  {
+    "id": "age_policy_verify_launch_body_with_qr_console",
+    "text": "Les fonctionnalités de discussion vocale ont été désactivées, vous devez faire vérifier votre âge.\\n* Scannez le code QR ou visitez\u00A0:"
+  },
+  {
+    "id": "age_policy_verify_launch_body_without_qr",
+    "text": "Les fonctionnalités du chat vocal ont été désactivées, vous devez faire vérifier votre âge. Effectuez les étapes et revenez ici une fois la vérification terminée."
+  },
+  {
+    "id": "age_policy_verify_popup_body_with_qr",
+    "text": "Vous devez vérifier votre âge pour utiliser cette fonctionnalité.\\n\\n* Scannez le code QR ou appuyez sur le bouton {0}. Effectuez les étapes et revenez ici une fois la vérification terminée."
+  },
+  {
+    "id": "age_policy_verify_popup_body_with_qr_console",
+    "text": "Vous devez vérifier votre âge pour utiliser cette fonctionnalité.\\n* Scannez le code QR ou visitez\u00A0:"
+  },
+  {
+    "id": "age_policy_verify_popup_body_without_qr",
+    "text": "Vous devez vérifier votre âge pour utiliser cette fonctionnalité. Effectuez les étapes et revenez ici une fois la vérification terminée."
+  },
+  {
+    "id": "age_policy_verify_popup_button_verify",
+    "text": "Vérifier votre âge"
+  },
+  {
+    "id": "age_policy_verify_popup_header",
+    "text": "Vérifier votre âge"
+  },
+  {
+    "id": "age_policy_verify_session_error_body",
+    "text": "Nous n'avons pas pu lancer la vérification de l'âge pour le moment. Veuillez réessayer ultérieurement.\\nRaison\u00A0: {0}"
+  },
+  {
+    "id": "age_policy_verify_start_over_button",
+    "text": "RECOMMENCER"
+  },
+  {
+    "id": "age_policy_verify_started_body",
+    "text": "La vérification est en cours. Effectuez les étapes et revenez ici une fois vérifié.\\nVous n'avez pas réussi\u00A0? Vous pouvez recommencer\u00A0!"
+  },
+  {
     "id": "age_warning_tile_screen",
     "text": "Ce jeu est destiné à tous les utilisateurs. Tu peux y jouer quel que soit ton âge."
   },

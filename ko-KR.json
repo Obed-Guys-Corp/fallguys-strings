@@ -20144,6 +20144,14 @@
     "text": "콘텐츠 다운로드 중"
   },
   {
+    "id": "downtime_151226_body",
+    "text": "Hey Beans! We need to do some work behind the scenes to keep the gears turning smoothly. This means Fall Guys will be unavailable for approximately an hour, starting at 9:00 UTC, 15th December."
+  },
+  {
+    "id": "downtime_151226_title",
+    "text": "Planned maintenance downtime"
+  },
+  {
     "id": "egs_no_exchange_token_message",
     "text": "교환 코드를 찾을 수 없습니다. 게임을 에픽게임즈 런처에서 다시 시작해 주세요.\\n오류가 계속 발생할 경우 지원 팀에 문의해 주세요."
   },

@@ -20144,6 +20144,14 @@
     "text": "下载进度"
   },
   {
+    "id": "downtime_151226_body",
+    "text": "Hey Beans! We need to do some work behind the scenes to keep the gears turning smoothly. This means Fall Guys will be unavailable for approximately an hour, starting at 9:00 UTC, 15th December."
+  },
+  {
+    "id": "downtime_151226_title",
+    "text": "Planned maintenance downtime"
+  },
+  {
     "id": "egs_no_exchange_token_message",
     "text": "未找到交换码，请从 Epic Games 启动器重启游戏。\\n如果错误持续出现，请联系支持团队。"
   },

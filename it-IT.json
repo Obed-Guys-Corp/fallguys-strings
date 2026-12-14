@@ -20144,6 +20144,14 @@
     "text": "Contenuto in download"
   },
   {
+    "id": "downtime_151226_body",
+    "text": "Hey Beans! We need to do some work behind the scenes to keep the gears turning smoothly. This means Fall Guys will be unavailable for approximately an hour, starting at 9:00 UTC, 15th December."
+  },
+  {
+    "id": "downtime_151226_title",
+    "text": "Planned maintenance downtime"
+  },
+  {
     "id": "egs_no_exchange_token_message",
     "text": "Non è stato trovato un codice di scambio. Riavvia il gioco e assicurati di farlo partire dal launcher di Epic Games.\\nSe l'errore si ripresenta, contatta l'assistenza."
   },

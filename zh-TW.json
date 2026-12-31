@@ -23148,6 +23148,14 @@
     "text": "组合包奖励：兔尾"
   },
   {
+    "id": "fp29_content_a_line_5",
+    "text": "即刻奖励：厚头龙"
+  },
+  {
+    "id": "fp29_content_a_line_7",
+    "text": "组合包奖励：巨爪船长"
+  },
+  {
     "id": "fp4_content_a_line_5",
     "text": "即刻奖励：胖陆行鸟"
   },
@@ -23358,6 +23366,10 @@
   {
     "id": "fp_title_28",
     "text": "2026 年 11 月声誉之券"
+  },
+  {
+    "id": "fp_title_29",
+    "text": "2027年1月声誉之券"
   },
   {
     "id": "fp_title_name",
@@ -30908,6 +30920,14 @@
     "text": "冰雪庆典声誉之券就快要结束了！立刻清除雪堆，寻找极地动物和冰霜外观物品，赢得双倍声誉值，还有更多精彩等你发现！"
   },
   {
+    "id": "newsfeed_famepass_29_available_desc",
+    "text": "在我们的“霸气侏罗纪”声誉之券中穿越时空！穿上咆哮霸气的恐爪龙套装，去追逐翼龙吧！留下你的印记！"
+  },
+  {
+    "id": "newsfeed_famepass_29_lastchance_desc",
+    "text": "我们的“霸气侏罗纪”声誉之券快要结束了。在剩下的恐龙（再次）灭绝之前，快去追捕它们吧！在游戏中获取2倍声誉值吧！吼！"
+  },
+  {
     "id": "newsfeed_famepass_5_available_desc",
     "text": "再次迎接古怪而奇妙的糖豆万圣夜！于 11 月 7 日之前，在全新的“不给糖就锤飞”声誉之券中解锁恐怖飞船长与丧尸布熊等套装，更有星耀币与更多好礼等着你。"
   },
@@ -31372,6 +31392,10 @@
     "text": "谁敢参加终极挑战？在大师排位赛循环中一展身手，证明自己是雷霆巨豆中心最强大的糖豆。获胜是达到黄金排名，赢取荣誉和特别表情奖励的最佳途径。戴上最好的发带，穿上最快的跑鞋，证明你的实力吧！"
   },
   {
+    "id": "newsfeed_mrc_desc_2",
+    "text": "谁敢参加终极挑战？在精通排位赛循环中一展身手，证明自己是雷霆巨豆中心最强大的糖豆。获胜是达到黄金排名，赢取荣誉和特别奖励的最佳途径。戴上最好的发带，穿上最快的跑鞋，证明你的实力吧！"
+  },
+  {
     "id": "newsfeed_mrc_fallball_title",
     "text": "激情足球糖豆杯大师排位赛"
   },
@@ -31540,7 +31564,15 @@
     "text": "排位赛循环即将结束！抓住机会，最终冲刺！提升排位、与其他糖豆互相竞技、赢取独特姿势以及一套绝世无双套装！立刻加入，考验你的能力吧！"
   },
   {
+    "id": "newsfeed_ranked_lastchance_desc_2",
+    "text": "排位赛循环即将结束！抓住机会，最终冲刺！提升排位、与其他糖豆互相竞技、赢取独特姿势以及一套传奇套装！立刻加入，考验你的能力吧！"
+  },
+  {
     "id": "newsfeed_ranked_launch_desc",
+    "text": "新的排位淘汰赛循环开始了！看看你的能耐，赢取徽章，并成为超级巨星！提升阶级，解锁独特姿势，如果你能成为雷霆巨豆中心的最强糖豆，便可获取本次循环的传奇套装。"
+  },
+  {
+    "id": "newsfeed_ranked_launch_desc_2",
     "text": "新的排位淘汰赛循环开始了！看看你的能耐，赢取徽章，并成为超级巨星！提升阶级，解锁独特姿势，如果你能成为雷霆巨豆中心的最强糖豆，便可获取本次循环的传奇套装。"
   },
   {
@@ -33416,6 +33448,22 @@
     "text": "谈判？"
   },
   {
+    "id": "nickname_rankedc12_ace",
+    "text": "排名C11 - 王牌"
+  },
+  {
+    "id": "nickname_rankedc12_gold",
+    "text": "排名C10 - 黄金"
+  },
+  {
+    "id": "nickname_rankedc12_star",
+    "text": "排名C11 - 明星"
+  },
+  {
+    "id": "nickname_rankedc12_superstar",
+    "text": "排名C10 - 巨星"
+  },
+  {
     "id": "nickname_rollcall_mrc1_bronze",
     "text": "滚滚而来青铜 C1"
   },
@@ -33426,6 +33474,18 @@
   {
     "id": "nickname_rollcall_mrc1_silver",
     "text": "滚滚而来白银 C1"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_bronze",
+    "text": "滚滚而来青铜 C2"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_gold",
+    "text": "滚滚而来黄金 C2"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_silver",
+    "text": "滚滚而来白银 C2"
   },
   {
     "id": "nickname_s09_01",
@@ -37818,6 +37878,10 @@
   {
     "id": "ranked_rollcall_cycle_1",
     "text": "滚滚而来排位 - 循环 1"
+  },
+  {
+    "id": "ranked_rollcall_cycle_2",
+    "text": "滚滚而来排位赛 - 循环 2"
   },
   {
     "id": "ranked_show_knockout",

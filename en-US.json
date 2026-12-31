@@ -23148,6 +23148,14 @@
     "text": "Bundle Bonus: Bunny Tails"
   },
   {
+    "id": "fp29_content_a_line_5",
+    "text": "Instant Reward: Pachycephalosaurus"
+  },
+  {
+    "id": "fp29_content_a_line_7",
+    "text": "Bundle Bonus: Captain Clawsome"
+  },
+  {
     "id": "fp4_content_a_line_5",
     "text": "Instant Reward: Fat Chocobo"
   },
@@ -23358,6 +23366,10 @@
   {
     "id": "fp_title_28",
     "text": "Fame Pass November '26"
+  },
+  {
+    "id": "fp_title_29",
+    "text": "Fame Pass January '27"
   },
   {
     "id": "fp_title_name",
@@ -30908,6 +30920,14 @@
     "text": "Our Frozen Festivities Fame Pass is almost over! Earn 2x Fame right now as you clear the snowdrifts for arctic animals and chilly cosmetics, plus much more!  "
   },
   {
+    "id": "newsfeed_famepass_29_available_desc",
+    "text": "Venture through time in our Jawsome Jurassic Fame Pass! Chase Pterodactyls in the roarsome Deinonychus costume. Leave your mark!"
+  },
+  {
+    "id": "newsfeed_famepass_29_lastchance_desc",
+    "text": "Our Jawsome Jurassic Fame Pass is almost over. Chase up the remaining dinos before they become extinct (again)! Earn 2x Fame in game right now. Roar!"
+  },
+  {
     "id": "newsfeed_famepass_5_available_desc",
     "text": "Get ready for the weird and the wonderful - Falloween is coming back! Unlock the Eldritch Sky Captain and Pawly Repaired costumes, plus more items and Show Bucks, in the new Trick or Yeet Fame Pass, running until November 7th."
   },
@@ -31372,6 +31392,10 @@
     "text": "Who will attempt the ultimate challenge? Prove yourself one of the Blunderdome's mightiest beans by competing in a Mastery Ranked Cycle. Winning is the best way to gold, glory and a unique Emote reward; so grab your finest sweatband and fastest running shoes, and see if you have what it takes!"
   },
   {
+    "id": "newsfeed_mrc_desc_2",
+    "text": "Who will attempt the ultimate challenge? Prove yourself one of the Blunderdome's mightiest beans by competing in a Mastery Ranked Cycle. Winning is the best way to gold, glory and a unique reward; so grab your finest sweatband and fastest running shoes, and see if you have what it takes!"
+  },
+  {
     "id": "newsfeed_mrc_fallball_title",
     "text": "Fall Ball Cup Mastery Ranked"
   },
@@ -31540,8 +31564,16 @@
     "text": "The Ranked Cycle is almost over! It's your last chance to rise up the ranks and compete against other beans to earn unique emoticons and a legendary costume! Dive in and test your skills!"
   },
   {
+    "id": "newsfeed_ranked_lastchance_desc_2",
+    "text": "The Ranked Cycle is almost over! It's your last chance to rise up the ranks and compete against other beans to earn unique nicknames and a legendary costume! Dive in and test your skills!"
+  },
+  {
     "id": "newsfeed_ranked_launch_desc",
     "text": "A new Ranked Knockout Cycle begins! Prove your skills, earn badges, and rise to Superstar status! Rank up, unlock unique emoticons and, if you're amongst the Blunderdome's top beans, you can earn this cycle's legendary costume."
+  },
+  {
+    "id": "newsfeed_ranked_launch_desc_2",
+    "text": "A new Ranked Knockout Cycle begins! Prove your skills, earn badges, and rise to Superstar status! Rank up, unlock unique nicknames and, if you're amongst the Blunderdome's top beans, you can earn this cycle's legendary costume."
   },
   {
     "id": "newsfeed_razorbill_desc",
@@ -33416,6 +33448,22 @@
     "text": "Parley?"
   },
   {
+    "id": "nickname_rankedc12_ace",
+    "text": "Ranked C12 - Ace"
+  },
+  {
+    "id": "nickname_rankedc12_gold",
+    "text": "Ranked C12 - Gold"
+  },
+  {
+    "id": "nickname_rankedc12_star",
+    "text": "Ranked C12 - Star"
+  },
+  {
+    "id": "nickname_rankedc12_superstar",
+    "text": "Ranked C12 - Superstar"
+  },
+  {
     "id": "nickname_rollcall_mrc1_bronze",
     "text": "Roll Call Bronze C1"
   },
@@ -33426,6 +33474,18 @@
   {
     "id": "nickname_rollcall_mrc1_silver",
     "text": "Roll Call Silver C1"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_bronze",
+    "text": "Roll Call Bronze C2"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_gold",
+    "text": "Roll Call Gold C2"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_silver",
+    "text": "Roll Call Silver C2"
   },
   {
     "id": "nickname_s09_01",
@@ -37818,6 +37878,10 @@
   {
     "id": "ranked_rollcall_cycle_1",
     "text": "Ranked Roll Call - Cycle 1"
+  },
+  {
+    "id": "ranked_rollcall_cycle_2",
+    "text": "Ranked Roll Call - Cycle 2"
   },
   {
     "id": "ranked_show_knockout",

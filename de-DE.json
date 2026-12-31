@@ -23148,6 +23148,14 @@
     "text": "Paket-Bonus: Häschenschwanz"
   },
   {
+    "id": "fp29_content_a_line_5",
+    "text": "Sofortbelohnung: Pachycephalosaurus"
+  },
+  {
+    "id": "fp29_content_a_line_7",
+    "text": "Pack-Bonus: Käpt'n Kralltastisch"
+  },
+  {
     "id": "fp4_content_a_line_5",
     "text": "Sofortbelohnung: Chocomoppel"
   },
@@ -23358,6 +23366,10 @@
   {
     "id": "fp_title_28",
     "text": "Ruhm-Pass November '26"
+  },
+  {
+    "id": "fp_title_29",
+    "text": "Ruhm-Pass Januar '27"
   },
   {
     "id": "fp_title_name",
@@ -30908,6 +30920,14 @@
     "text": "Unser Ruhm-Pass „Frostige Festivitäten“ neigt sich dem Ende zu! Verdiene den doppelten Ruhm, während du die Schneehaufen nach arktischen Tieren, coolen kosmetischen Gegenständen und mehr durchwühlst!"
   },
   {
+    "id": "newsfeed_famepass_29_available_desc",
+    "text": "Reise durch die Zeit mit unserem urcoolen Urzeit-Ruhm-Pass! Jage im brüllanten Deinonychus-Kostüm Pterodaktylen. Hinterlasse Spuren!"
+  },
+  {
+    "id": "newsfeed_famepass_29_lastchance_desc",
+    "text": "Unser schnapptastischer Urzeit-Ruhm-Pass ist fast vorbei. Spüre die restlichen Dinos auf, bevor sie (wieder) aussterben! Verdiene jetzt doppeltes Prestige im Spiel! Brüll!"
+  },
+  {
     "id": "newsfeed_famepass_5_available_desc",
     "text": "Mach dich bereit für das Gruselige und das Grandiose\u00A0– Falloween kehrt zurück! Schalte im neuen „Saures oder Hammer“-Ruhm-Pass bis zum 7.\u00A0November Kostüme wie „Gruseliger Himmelskäpt'n“ und „Notdürftig genäht“ sowie weitere Gegenstände und Show-Bucks frei."
   },
@@ -31372,6 +31392,10 @@
     "text": "Wer wagt es, sich der ultimative Herausforderung zu stellen? Beweise in einer Meisterschafts-Ranked-Runde, dass du dir einen Platz unter den triumphalsten Bohnengrößen der Stolperhalle verdienst. Wenn du gewinnst, bist du auf dem direkten Weg zu Gold, Ruhm und einzigartigen Emotes! Schnapp dir jetzt deinen feinstes Schweißband und deine Turborennschuhe und zeige, was in dir steckt."
   },
   {
+    "id": "newsfeed_mrc_desc_2",
+    "text": "Wer wagt es, sich der ultimativen Herausforderung zu stellen? Beweise in einer Meisterschafts-Ranked-Runde, dass du einen Platz unter den triumphalsten Bohnengrößen der Stolperhalle verdienst. Wenn du gewinnst, bist du auf dem direkten Weg zu Gold, Ruhm und einer einzigartigen Belohnung! Schnapp dir jetzt dein feinstes Schweißband und deine Turborennschuhe und zeige, was in dir steckt."
+  },
+  {
     "id": "newsfeed_mrc_fallball_title",
     "text": "Sturzball-Meisterschaft\u00A0– Meisterschafts-Ranked"
   },
@@ -31540,8 +31564,16 @@
     "text": "Die Ranked-Runde ist fast vorbei! Es ist deine letzte Chance, in den Rängen aufzusteigen und gegen andere Bohnen anzutreten, um einzigartige Emoticons und ein legendäres Kostüm zu erhalten! Stürz dich ins Vergnügen und zeig, was du kannst!"
   },
   {
+    "id": "newsfeed_ranked_lastchance_desc_2",
+    "text": "Der Ranked-Zyklus ist fast vorbei! Es ist deine letzte Chance, in den Rängen aufzusteigen und gegen andere Bohnen anzutreten, um einzigartige Spitznamen und ein legendäres Kostüm zu verdienen! Nimm die Herausforderung an und teste deine Fertigkeiten!"
+  },
+  {
     "id": "newsfeed_ranked_launch_desc",
     "text": "Ein neuer Zyklus Ranked Knockout beginnt! Zeige, wozu du fähig bist, verdiene dir Abzeichen und erreiche den Superstar-Status! Steige im Rang auf, schalte einzigartige Emoticons frei und wenn du zu den besten Bohnen der Stolperhalle gehörst, kannst du dir das legendäre Kostüm dieses Zyklus verdienen."
+  },
+  {
+    "id": "newsfeed_ranked_launch_desc_2",
+    "text": "Ein neuer Ranked Knockout-Zyklus beginnt! Beweise dein Können, verdiene Abzeichen und steige zum Superstar auf! Steige im Rang auf, schalte einzigartige Titel frei, und wenn du zu den besten Bohnen des Stolperdomes gehörst, kannst du dir das legendäre Kostüm dieser Rotation verdienen."
   },
   {
     "id": "newsfeed_razorbill_desc",
@@ -33416,6 +33448,22 @@
     "text": "Reden wir!"
   },
   {
+    "id": "nickname_rankedc12_ace",
+    "text": "Ranked C12 – Ass"
+  },
+  {
+    "id": "nickname_rankedc12_gold",
+    "text": "Ranked C12 – Gold"
+  },
+  {
+    "id": "nickname_rankedc12_star",
+    "text": "Ranked C12 – Stern"
+  },
+  {
+    "id": "nickname_rankedc12_superstar",
+    "text": "Ranked C12 – Superstar"
+  },
+  {
     "id": "nickname_rollcall_mrc1_bronze",
     "text": "Rollkommando Bronze C1"
   },
@@ -33426,6 +33474,18 @@
   {
     "id": "nickname_rollcall_mrc1_silver",
     "text": "Rollkommando Silber C1"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_bronze",
+    "text": "Rollkommando Bronze C2"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_gold",
+    "text": "Rollkommando Gold C2"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_silver",
+    "text": "Rollkommando Silber C2"
   },
   {
     "id": "nickname_s09_01",
@@ -37818,6 +37878,10 @@
   {
     "id": "ranked_rollcall_cycle_1",
     "text": "Ranked Rollkommando\u00A0– Runde\u00A01"
+  },
+  {
+    "id": "ranked_rollcall_cycle_2",
+    "text": "Ranked Rollkommando\u00A0– Runde\u00A02"
   },
   {
     "id": "ranked_show_knockout",

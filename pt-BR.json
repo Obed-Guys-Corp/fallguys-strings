@@ -23148,6 +23148,14 @@
     "text": "Bônus do Pacote: Caudas de Coelho"
   },
   {
+    "id": "fp29_content_a_line_5",
+    "text": "Recompensa Instantânea: Paquicefalossauro"
+  },
+  {
+    "id": "fp29_content_a_line_7",
+    "text": "Bônus do Pacote: Capitã Garravilha"
+  },
+  {
     "id": "fp4_content_a_line_5",
     "text": "Recompensa Imediata: Chocobo Gordo"
   },
@@ -23358,6 +23366,10 @@
   {
     "id": "fp_title_28",
     "text": "Jornada da Fama — Novembro de 2026"
+  },
+  {
+    "id": "fp_title_29",
+    "text": "Jornada da Fama: janeiro de 2027"
   },
   {
     "id": "fp_title_name",
@@ -30908,6 +30920,14 @@
     "text": "Nossa Jornada da Fama das Festividades Congeladas está quase no fim! Ganhe o dobro de Fama no jogo agora mesmo enquanto você procura por animais árticos e itens cosméticos geladinhos nos montes de neve, e muito mais!"
   },
   {
+    "id": "newsfeed_famepass_29_available_desc",
+    "text": "Aventure-se no tempo com a nossa Jornada da Fama Jurássica! Persiga pterodáctilos com o fantástico traje Garra Terrível. Deixe sua marca!"
+  },
+  {
+    "id": "newsfeed_famepass_29_lastchance_desc",
+    "text": "A nossa incrível Jornada da Fama Jurássica está quase no fim. Corra atrás dos dinos restantes antes que eles fiquem extintos (de novo)! Receba 2x de Fama no jogo agora mesmo. Rawr!"
+  },
+  {
     "id": "newsfeed_famepass_5_available_desc",
     "text": "Prepare-se para estranhezas e maravilhas... A Cúpula do Sustão está voltando! Desbloqueie os trajes Capitão do Céu Sobrenatural e Ponto Cruzes, além de outros itens e Bufunfas na nova Jornada da Fama Gostosuras ou Fraturas, até 7 de novembro."
   },
@@ -31372,6 +31392,10 @@
     "text": "Quem vai encarar o desafio supremo? Prove que é uma das jujubas mais poderosas da Cúpula do Tombão competindo em um Ciclo Ranqueado de Maestria. O melhor caminho para o ouro, a glória e um Gesto exclusivo é vencer, então peguem suas faixas de cabeça mais estilosas e os tênis de corrida mais rápidos e descubra se você dá conta do recado!"
   },
   {
+    "id": "newsfeed_mrc_desc_2",
+    "text": "Quem tentará encarar o desafio definitivo? Prove que você é uma das jujubas mais poderosas da Cúpula do Tombão competindo em um Ciclo Ranqueado de Maestria. Vencer é a melhor forma de conseguir ouro, glória e uma recompensa exclusiva; então pegue sua melhor faixas de cabeça e seus calçados mais velozes e veja se você tem o que é preciso!"
+  },
+  {
     "id": "newsfeed_mrc_fallball_title",
     "text": "Ranqueada de Maestria de Copa Atrapalhada"
   },
@@ -31540,8 +31564,16 @@
     "text": "O Ciclo Ranqueado está quase acabando! Esta é sua última chance de subir nos ranks e competir contra outras jujubas para ganhar emoticons exclusivos e um traje lendário! Participe e teste suas habilidades!"
   },
   {
+    "id": "newsfeed_ranked_lastchance_desc_2",
+    "text": "O ciclo ranqueado está quase no fim! É a sua última chance de subir de ranque e competir contra outras jujubas para ganhar títulos exclusivos e um traje lendário! Mergulhe de cabeça e teste suas habilidades!"
+  },
+  {
     "id": "newsfeed_ranked_launch_desc",
     "text": "Começou um novo Ciclo da Eliminação Ranqueada! Prove suas habilidades, ganhe emblemas e alcance o status de Superestrela! Suba na classificação, desbloqueie emoticons exclusivos e, se estiver entre as melhores jujubas da Cúpula do Tombão, você receberá o lendário traje deste ciclo."
+  },
+  {
+    "id": "newsfeed_ranked_launch_desc_2",
+    "text": "Um novo Ciclo da Eliminação Ranqueada começou! Mostre suas habilidades, ganhe medalhas e alcance o status de Superestrela! Suba de ranque, desbloqueie apelidos exclusivos e, se ficar entre as melhores jujubas da Cúpula do Tombão, você ganha o traje lendário deste ciclo."
   },
   {
     "id": "newsfeed_razorbill_desc",
@@ -33416,6 +33448,22 @@
     "text": "Parola?"
   },
   {
+    "id": "nickname_rankedc12_ace",
+    "text": "Ranqueada C12 — Ás"
+  },
+  {
+    "id": "nickname_rankedc12_gold",
+    "text": "Ranqueada C12 — Ouro"
+  },
+  {
+    "id": "nickname_rankedc12_star",
+    "text": "Ranqueada C12 — Estrela"
+  },
+  {
+    "id": "nickname_rankedc12_superstar",
+    "text": "Ranqueada C12 — Superestrela"
+  },
+  {
     "id": "nickname_rollcall_mrc1_bronze",
     "text": "Mil Anéis Bronze C1"
   },
@@ -33426,6 +33474,18 @@
   {
     "id": "nickname_rollcall_mrc1_silver",
     "text": "Mil Anéis Prata C1"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_bronze",
+    "text": "Mil Anéis Bronze C2"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_gold",
+    "text": "Mil Anéis Ouro C2"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_silver",
+    "text": "Mil Anéis Prata C2"
   },
   {
     "id": "nickname_s09_01",
@@ -37818,6 +37878,10 @@
   {
     "id": "ranked_rollcall_cycle_1",
     "text": "Ranqueado de Mil Anéis - Ciclo 1"
+  },
+  {
+    "id": "ranked_rollcall_cycle_2",
+    "text": "Ranqueado de Mil Anéis — Ciclo 2"
   },
   {
     "id": "ranked_show_knockout",

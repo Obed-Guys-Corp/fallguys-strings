@@ -23148,6 +23148,14 @@
     "text": "Bonus del lote: Colita conejil"
   },
   {
+    "id": "fp29_content_a_line_5",
+    "text": "Recompensa instantánea: Paquicefalosaurio"
+  },
+  {
+    "id": "fp29_content_a_line_7",
+    "text": "Lote adicional: Capitana garratástica"
+  },
+  {
     "id": "fp4_content_a_line_5",
     "text": "Recompensa instantánea: Chocobo gordo"
   },
@@ -23358,6 +23366,10 @@
   {
     "id": "fp_title_28",
     "text": "Pase de estrellas de noviembre de 2026"
+  },
+  {
+    "id": "fp_title_29",
+    "text": "Pase de estrellas de enero de 2027"
   },
   {
     "id": "fp_title_name",
@@ -30908,6 +30920,14 @@
     "text": "¡El pase de estrellas del Festival Congelado casi ha terminado! Gana el doble de fama ya mismo mientras despejas la nieve en busca de animales árticos y objetos cosméticos helados."
   },
   {
+    "id": "newsfeed_famepass_29_available_desc",
+    "text": "¡Viaja en el tiempo con el pase de estrellas Jurásico! Persigue pterodáctilos con el traje Deinonychus. ¡Deja tu marca!"
+  },
+  {
+    "id": "newsfeed_famepass_29_lastchance_desc",
+    "text": "Nuestro mandibuloso pase de estrellas de Jurásico casi ha terminado. ¡Persigue a los dinosaurios restantes antes de que se extingan (otra vez)! Gana el doble de fama en el juego ahora mismo. ¡Roar!"
+  },
+  {
     "id": "newsfeed_famepass_5_available_desc",
     "text": "Prepárate para lo extraño y lo maravilloso: ¡Sustolandia está de vuelta! Hasta el 7 de noviembre, desbloquea los disfraces Capitán estelar sobrenatural y Zombiosito, y consigue más objetos y alubiones con el nuevo pase de estrellas Truco o martillazo."
   },
@@ -31372,6 +31392,10 @@
     "text": "¿Quién quiere intentar el desafío definitivo? Demuestra que eres una de las alubias más poderosas de la Cúpula del Tropiezo compitiendo en un ciclo clasificatorio de maestría. La victoria es el mejor camino para alcanzar el oro, la gloria y un gesto, así que ponte tu mejor cinta para el pelo y tus zapatillas más rápidas y demuestra que tienes lo que hay que tener."
   },
   {
+    "id": "newsfeed_mrc_desc_2",
+    "text": "¿Quién intentará el desafío definitivo? Demuestra que eres una de las alubias más poderosas de la Cúpula del Tropiezo compitiendo en un ciclo del modo Clasificatoria de maestría. La victoria es la forma más rápida de conseguir oro, gloria y una recompensa única, así que coge tu mejor cinta para el sudor y tus zapatillas de correr más rápidas, ¡y demuestra lo que vales!"
+  },
+  {
     "id": "newsfeed_mrc_fallball_title",
     "text": "Clasificatoria: maestría en la copa de la pelota loca"
   },
@@ -31540,8 +31564,16 @@
     "text": "¡El ciclo de Clasificatoria está a punto de terminar! Es tu última oportunidad de ascender y competir contra otras alubias para conseguir emoticonos únicos y un disfraz legendario. ¡Lánzate y pon a prueba tus habilidades!"
   },
   {
+    "id": "newsfeed_ranked_lastchance_desc_2",
+    "text": "¡El ciclo de Clasificatoria casi ha terminado! ¡Es tu última oportunidad de subir puestos en la clasificación y competir contra otras alubias para conseguir títulos exclusivos y un disfraz legendario! ¡Sumérgete y pon a prueba tus habilidades!"
+  },
+  {
     "id": "newsfeed_ranked_launch_desc",
     "text": "¡Comienza un nuevo ciclo de Clasificatoria de Eliminatoria! ¡Demuestra tus habilidades, gana insignias y alcanza el estatus de Superestrella! Sube de rango para desbloquear emoticonos únicos y, si llegas a estar entre la élite de las alubias de la Cúpula del Tropiezo, puedes conseguir el disfraz legendario de este ciclo."
+  },
+  {
+    "id": "newsfeed_ranked_launch_desc_2",
+    "text": "¡Empieza un nuevo ciclo de clasificatoria de eliminatoria! ¡Demuestra tus habilidades, consigue insignias y álzate con el rango de superestrella! Sube de rango, desbloquea apodos únicos y, si te encuentras entre las mejores alubias de Cúpula del Tropezón, podrás conseguir el traje legendario de este ciclo."
   },
   {
     "id": "newsfeed_razorbill_desc",
@@ -33416,6 +33448,22 @@
     "text": "¿Parlamento?"
   },
   {
+    "id": "nickname_rankedc12_ace",
+    "text": "Clasificatoria C12 - As"
+  },
+  {
+    "id": "nickname_rankedc12_gold",
+    "text": "Clasificatoria C12 - Oro"
+  },
+  {
+    "id": "nickname_rankedc12_star",
+    "text": "Clasificatoria C12 - Estrella"
+  },
+  {
+    "id": "nickname_rankedc12_superstar",
+    "text": "Clasificatoria C12 - Superestrella"
+  },
+  {
     "id": "nickname_rollcall_mrc1_bronze",
     "text": "Rodar y rodar: Bronce (C1)"
   },
@@ -33426,6 +33474,18 @@
   {
     "id": "nickname_rollcall_mrc1_silver",
     "text": "Rodar y rodar: Plata (C1)"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_bronze",
+    "text": "Rodar y rodar: Bronce C2"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_gold",
+    "text": "Rodar y rodar: Oro C2"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_silver",
+    "text": "Rodar y rodar: Plata C2"
   },
   {
     "id": "nickname_s09_01",
@@ -37818,6 +37878,10 @@
   {
     "id": "ranked_rollcall_cycle_1",
     "text": "Clasificatoria: Rodar y rodar (ciclo 1)"
+  },
+  {
+    "id": "ranked_rollcall_cycle_2",
+    "text": "Clasificatoria Rodar y rodar - Ciclo 2"
   },
   {
     "id": "ranked_show_knockout",

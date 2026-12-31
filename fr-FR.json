@@ -23148,6 +23148,14 @@
     "text": "Bonus de pack\u00A0: Lapinou à collerette rose"
   },
   {
+    "id": "fp29_content_a_line_5",
+    "text": "Récompense instantanée\u00A0: Pachycéphalosaure"
+  },
+  {
+    "id": "fp29_content_a_line_7",
+    "text": "Bonus de pack\u00A0: Chaton kawaï"
+  },
+  {
     "id": "fp4_content_a_line_5",
     "text": "Récompense instantanée\u00A0: Gros chocobo"
   },
@@ -23358,6 +23366,10 @@
   {
     "id": "fp_title_28",
     "text": "Pass VIP - Novembre\u00A02026"
+  },
+  {
+    "id": "fp_title_29",
+    "text": "Passe VIP janvier\u00A02027"
   },
   {
     "id": "fp_title_name",
@@ -30908,6 +30920,14 @@
     "text": "Notre Pass VIP Festivités givrées est presque terminé\u00A0! Gagne le double de célébrité à partir d'aujourd'hui et déblaie les congères qui cachent des animaux polaires, des objets cosmétiques super frais et bien plus encore\u00A0!"
   },
   {
+    "id": "newsfeed_famepass_29_available_desc",
+    "text": "Voyage dans le temps avec le passe VIP Jurassique rugissant\u00A0! Pourchasse des ptérodactyles dans le costume féroce Vélociraptor violet. Laisse ta marque\u00A0!"
+  },
+  {
+    "id": "newsfeed_famepass_29_lastchance_desc",
+    "text": "Le passe VIP Jurassique féroce est presque terminé. Poursuis les dinosaures restants avant qu'ils ne s'éteignent (à nouveau)\u00A0! Obtiens 2x plus de célébrité en jeu dès maintenant. Grrr\u00A0!"
+  },
+  {
     "id": "newsfeed_famepass_5_available_desc",
     "text": "Prépare-toi à faire le plein de bizarreries et de merveilles\u00A0: Falloween est de retour\u00A0! Déverrouille les costumes Poulpilote et Ours rapiécé, et bien d'autres objets et Émissous dans le nouveau Pass VIP Des bonbons et que ça saute, jusqu'au 7\u00A0novembre."
   },
@@ -31372,6 +31392,10 @@
     "text": "Qui relèvera le défi ultime\u00A0? Prouve que tu fais partie des haricots les plus forts du Blunderdome en participant à un cycle classé de maîtrise. La victoire reste le meilleur moyen de t'assurer l'or, la gloire et l'animation unique à gagner, alors enfile ton plus beau bandeau et tes meilleures baskets pour tout donner\u00A0!"
   },
   {
+    "id": "newsfeed_mrc_desc_2",
+    "text": "Qui relèvera le défi ultime\u00A0? Prouve que tu fais partie des haricots les plus forts du Blunderdome en participant à un cycle classé de maîtrise. La victoire reste le meilleur moyen de t'assurer l'or, la gloire et une récompense unique à gagner, alors enfile ton plus beau bandeau et tes meilleures baskets pour tout donner\u00A0!"
+  },
+  {
     "id": "newsfeed_mrc_fallball_title",
     "text": "Maîtrise de Tournoi de Fall Ball - Classé"
   },
@@ -31540,8 +31564,16 @@
     "text": "Le cycle classé est bientôt terminé\u00A0! C'est ta dernière chance de grimper dans le classement et d'affronter d'autres haricots pour remporter des émoticônes uniques et un costume légendaire\u00A0! Lance-toi et viens relever le défi\u00A0!"
   },
   {
+    "id": "newsfeed_ranked_lastchance_desc_2",
+    "text": "Le cycle classé est presque terminé ! C'est ta dernière chance de gravir les échelons et d'affronter d'autres haricots pour remporter des surnoms uniques et un costume légendaire ! Plonge dans l'action et mets tes talents à l'épreuve !"
+  },
+  {
     "id": "newsfeed_ranked_launch_desc",
     "text": "Un nouveau cycle de tournois classés commence\u00A0! Participe pour prouver tes compétences, gagner des badges et accéder au statut de Superstar\u00A0! Passe au niveau supérieur, déverrouille des émoticônes uniques et, si tu fais partie des meilleurs haricots du Blunderdome, tu recevras le costume légendaire de ce cycle."
+  },
+  {
+    "id": "newsfeed_ranked_launch_desc_2",
+    "text": "Un nouveau cycle des Tournois classés commence\u00A0! Montre tes talents, gagne des badges et atteins le statut de Superstar\u00A0! Monte en grade, débloque des surnoms uniques et, si tu fais partie des haricots d'élite, tu pourras remporter la tenue légendaire de ce cycle."
   },
   {
     "id": "newsfeed_razorbill_desc",
@@ -33416,6 +33448,22 @@
     "text": "Pourparlers\u00A0?"
   },
   {
+    "id": "nickname_rankedc12_ace",
+    "text": "Classé C9 - Pro"
+  },
+  {
+    "id": "nickname_rankedc12_gold",
+    "text": "Classé C12 - Or"
+  },
+  {
+    "id": "nickname_rankedc12_star",
+    "text": "Classé C12 - Étoile"
+  },
+  {
+    "id": "nickname_rankedc12_superstar",
+    "text": "Classé C12 - Superstar"
+  },
+  {
     "id": "nickname_rollcall_mrc1_bronze",
     "text": "Tournée Générale C1 - Bronze"
   },
@@ -33426,6 +33474,18 @@
   {
     "id": "nickname_rollcall_mrc1_silver",
     "text": "Tournée Générale C1 - Argent"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_bronze",
+    "text": "Tournée Générale C2 - Bronze"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_gold",
+    "text": "Tournée Générale C2 - Or"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_silver",
+    "text": "Tournée Générale C2 - Argent"
   },
   {
     "id": "nickname_s09_01",
@@ -37818,6 +37878,10 @@
   {
     "id": "ranked_rollcall_cycle_1",
     "text": "Tournée Générale classé - Cycle\u00A01"
+  },
+  {
+    "id": "ranked_rollcall_cycle_2",
+    "text": "Tournée Générale - Cycle 2"
   },
   {
     "id": "ranked_show_knockout",

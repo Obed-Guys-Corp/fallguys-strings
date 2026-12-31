@@ -23148,6 +23148,14 @@
     "text": "Bonus za zestaw: Kicajka"
   },
   {
+    "id": "fp29_content_a_line_5",
+    "text": "Natychmiastowa nagroda: Pachycefalozaur"
+  },
+  {
+    "id": "fp29_content_a_line_7",
+    "text": "Bonus za zestaw: Kapitan Pazurna"
+  },
+  {
     "id": "fp4_content_a_line_5",
     "text": "Natychmiastowa nagroda: Gruby chocobo"
   },
@@ -23358,6 +23366,10 @@
   {
     "id": "fp_title_28",
     "text": "Pociąg do sławy – listopad\u00A02026"
+  },
+  {
+    "id": "fp_title_29",
+    "text": "Pociąg do sławy – styczeń\u00A02027"
   },
   {
     "id": "fp_title_name",
@@ -30908,6 +30920,14 @@
     "text": "Nasz Pociąg do sławy: Mroźne mistrzostwa wkrótce odjedzie! Zdobądź teraz 2 x tyle sławy, usuwając zaspy w poszukiwaniu arktycznych zwierząt, lodowatych przedmiotów kosmetycznych i nie tylko!"
   },
   {
+    "id": "newsfeed_famepass_29_available_desc",
+    "text": "Udaj się w podróż w czasie dzięki naszemu odlotowo-jurajskiemu Pociągowi do sławy! Goń pterodaktyle w ryczącym kostiumie deinonycha. Zostaw ślad!"
+  },
+  {
+    "id": "newsfeed_famepass_29_lastchance_desc",
+    "text": "Nasz odlotowo-jurajski Pociąg do sławy zaraz odjedzie! Złap pozostałe dinozaury, zanim wyginą (ponownie)! 2 x tyle Sławy w grze – zdobądź teraz! Ryk!"
+  },
+  {
     "id": "newsfeed_famepass_5_available_desc",
     "text": "Nadchodzi Falloween – przygotuj się na masę cudów i dziwów! Odblokuj stroje takie jak Kapitan Grozy i Łatmiś oraz więcej przedmiotów i show-dolców w nowym Pociągu do sławy: Cukierek albo yeetus, który potrwa do 7\u00A0listopada."
   },
@@ -31372,6 +31392,10 @@
     "text": "Kto podejmie się ostatecznego wyzwania? Udowodnij, że jesteś jedną z najpotężniejszych fasolek Blunderdome, biorąc udział w rankingowym cyklu mistrzostwa. Zwycięstwo to najlepszy sposób, by zdobyć złoto, chwałę i unikatową nagrodę w formie emotikonu. Włóż więc swoją najlepszą opaskę, chwyć za najszybsze trampki i przekonaj się, czy masz w sobie to coś!"
   },
   {
+    "id": "newsfeed_mrc_desc_2",
+    "text": "Kto odważy się podjąć ostateczne wyzwanie? Udowodnij, że jesteś jedną z najpotężniejszych fasolek Blunderdome, rywalizując w rankingowym cyklu mistrzostwa. Wygrana to najlepszy sposób na złoto, chwałę i wyjątkową nagrodę; więc weź najlepszą opaskę, załóż najszybsze buty i sprawdź, czy masz to, czego trzeba!"
+  },
+  {
     "id": "newsfeed_mrc_fallball_title",
     "text": "Mistrzostwa Fasolkopiłki – rankingowe mistrzostwo"
   },
@@ -31540,8 +31564,16 @@
     "text": "Rankingowy cykl prawie dobiegł końca! To ostatnia szansa, żeby wspiąć się w rankingu i zmierzyć z innymi fasolkami oraz zdobyć wyjątkowe emotikony i legendarny strój! Daj nura i pokaż, na co cię stać!"
   },
   {
+    "id": "newsfeed_ranked_lastchance_desc_2",
+    "text": "Cykl rankingowy prawie się zakończył! To twoja ostatnia szansa na awans w rankingu i rywalizację z innymi fasolkami o unikalne pseudonimy i legendarny strój! Zanurkuj do gry i sprawdź swoje umiejętności!"
+  },
+  {
     "id": "newsfeed_ranked_launch_desc",
     "text": "Nadchodzi nowy cykl Rankingowego nokautu! Pokaż swoje umiejętności, zdobywaj odznaki i osiągnij status supergwiazdy! Awansuj i odblokuj unikalne emotki, a jeśli znajdziesz się wśród najlepszych fasolek w Blunderdome, możesz zdobyć legendarny strój tego cyklu."
+  },
+  {
+    "id": "newsfeed_ranked_launch_desc_2",
+    "text": "Rozpoczyna się nowy cykl rankingowy Nokautu! Udowodnij swoje umiejętności, zdobywaj odznaki i zdobądź status Supergwiazdy! Awansuj rangę, odblokowuj wyjątkowe pseudonimy, a jeśli będziesz wśród najlepszych fasolek w Blunderdome, zdobędziesz legendarny strój z tego cyklu."
   },
   {
     "id": "newsfeed_razorbill_desc",
@@ -33416,6 +33448,22 @@
     "text": "Rozejm?"
   },
   {
+    "id": "nickname_rankedc12_ace",
+    "text": "Gra rankingowa C12 – As"
+  },
+  {
+    "id": "nickname_rankedc12_gold",
+    "text": "Gra rankingowa C12 – Złoto"
+  },
+  {
+    "id": "nickname_rankedc12_star",
+    "text": "Gra rankingowa C12 – Gwiazda"
+  },
+  {
+    "id": "nickname_rankedc12_superstar",
+    "text": "Gra rankingowa C12 – Supergwiazda"
+  },
+  {
     "id": "nickname_rollcall_mrc1_bronze",
     "text": "Seria Zawirowanych – brąz C1"
   },
@@ -33426,6 +33474,18 @@
   {
     "id": "nickname_rollcall_mrc1_silver",
     "text": "Seria Zawirowanych – srebro C1"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_bronze",
+    "text": "Seria Zawirowanych – brąz C2"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_gold",
+    "text": "Seria Zawirowanych – złoto C2"
+  },
+  {
+    "id": "nickname_rollcall_mrc2_silver",
+    "text": "Seria Zawirowanych – srebro C2"
   },
   {
     "id": "nickname_s09_01",
@@ -37818,6 +37878,10 @@
   {
     "id": "ranked_rollcall_cycle_1",
     "text": "Rankingowa Seria Zawirowanych – cykl 1"
+  },
+  {
+    "id": "ranked_rollcall_cycle_2",
+    "text": "Rankingowa Seria Zawirowanych – cykl 2"
   },
   {
     "id": "ranked_show_knockout",
